@@ -1,0 +1,6 @@
+route_id,category,stop_sequence,stop_name,latitude,longitude,coord_status
+FAKE-1,Mini Bus,1,Testpur 5,1.0,2.0,estimated
+FAKE-1,Mini Bus,2,Testpur 5½,1.1,2.1,geocoded_unverified
+FAKE-1,Mini Bus,3,Dummyabad,,,missing
+FAKE-2,Coach,1,Dummyabad,,,missing
+FAKE-2,Coach,2,Nowhere Chowk,1.2,2.2,estimated

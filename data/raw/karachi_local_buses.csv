@@ -1,0 +1,1280 @@
+﻿route_id,category,stop_sequence,stop_name,latitude,longitude,coord_status
+A-3,Mini Bus,1,New Sabzi Mandi,24.961107,67.178477,estimated
+A-3,Mini Bus,2,Al-Asif Square,24.9510215,67.0915684,geocoded_unverified
+A-3,Mini Bus,3,Scout Colony,24.9428021,67.0988568,geocoded_unverified
+A-3,Mini Bus,4,Maskan,24.93596,67.098098,estimated
+A-3,Mini Bus,5,Disco Bakery,24.929117,67.097339,geocoded_unverified
+A-3,Mini Bus,6,Gulshan Chorangi,24.9200114,67.0948149,geocoded_unverified
+A-3,Mini Bus,7,NIPA Chorangi,24.9179068,67.0966529,geocoded_unverified
+A-3,Mini Bus,8,Urdu College,24.9130813,67.0912676,geocoded_unverified
+A-3,Mini Bus,9,Hasan Square,24.9007046,67.0725224,geocoded_unverified
+A-3,Mini Bus,10,Essa Nagri,24.8915842,67.0609951,geocoded_unverified
+A-3,Mini Bus,11,Ghareebabad,24.908679,67.041517,geocoded_unverified
+A-3,Mini Bus,12,Liaqatabad 10,24.9087931,67.0514557,geocoded_unverified
+A-3,Mini Bus,13,No.4,24.9093394,67.0714041,geocoded_unverified
+A-3,Mini Bus,14,Petrol Pump,24.906112,67.047116,estimated
+A-3,Mini Bus,15,Nazimabad 2,24.9028848,67.0334094,geocoded_unverified
+A-3,Mini Bus,16,Habib Bank,24.8843484,67.0288118,geocoded_unverified
+A-3,Mini Bus,17,Ghani Chorangi,24.8927028,66.9885369,geocoded_unverified
+A-3,Mini Bus,18,Sher Shah,24.888252,66.9835059,geocoded_unverified
+A-3,Mini Bus,19,Gulbai Chowk,24.8751126,66.9703917,geocoded_unverified
+A-3,Mini Bus,20,Machar Colony,24.8629434,66.9798579,geocoded_unverified
+A-3,Mini Bus,21,Agrah Taj,24.875579,67.0315996,geocoded_unverified
+A-3,Mini Bus,22,IC,24.8873333,67.043823,geocoded_unverified
+A-3,Mini Bus,23,Kharadar,24.8500499,66.9943642,geocoded_unverified
+A-3,Mini Bus,24,Tower,24.861372,67.002673,estimated
+A-3,Mini Bus,25,West Wharf,24.8467111,66.9838167,geocoded_unverified
+A-3,Mini Bus,26,Dockyard,24.8303869,66.9710483,geocoded_unverified
+A-25,Mini Bus,1,Abdullah Gabol Goth,25.0320204,67.124965,geocoded_unverified
+A-25,Mini Bus,2,New Sabzi Mandi,24.961107,67.178477,estimated
+A-25,Mini Bus,3,Punjab Adda,24.991521,67.108267,estimated
+A-25,Mini Bus,4,Al-Asif Square,24.9510215,67.0915684,geocoded_unverified
+A-25,Mini Bus,5,Sohrab Goth,24.9505443,67.0897399,geocoded_unverified
+A-25,Mini Bus,6,Water Pump,24.935298,67.074495,estimated
+A-25,Mini Bus,7,Ayesha Manzil,24.9267993,67.0642152,geocoded_unverified
+A-25,Mini Bus,8,Karimabad,24.9193056,67.0592494,geocoded_unverified
+A-25,Mini Bus,9,Liaqatabad 10,24.9087931,67.0514557,geocoded_unverified
+A-25,Mini Bus,10,No.4,24.9093394,67.0714041,geocoded_unverified
+A-25,Mini Bus,11,Petrol Pump,24.906112,67.047116,estimated
+A-25,Mini Bus,12,Nazimabad 2,24.9028848,67.0334094,geocoded_unverified
+A-25,Mini Bus,13,Habib Bank,24.8843484,67.0288118,geocoded_unverified
+A-25,Mini Bus,14,Valika,24.9023977,67.0433515,geocoded_unverified
+A-25,Mini Bus,15,Site Thana,24.9051595,67.0042082,geocoded_unverified
+A-25,Mini Bus,16,Labour Square,24.9043422,66.9835094,geocoded_unverified
+A-25,Mini Bus,17,Rasheedabad,24.9092267,66.9772739,geocoded_unverified
+A-25,Mini Bus,18,Muhajir Camp 7,24.9075095,66.9638897,geocoded_unverified
+A-25,Mini Bus,19,19/D,24.918802,66.9721708,geocoded_unverified
+A-25,Mini Bus,20,Roobi Cinema,24.931505,66.953,estimated
+A-25,Mini Bus,21,Mwach Goth,24.922179,66.968913,estimated
+A-25,Mini Bus,22,Naval Colony,24.889558,67.037032,estimated
+A-25,Mini Bus,23,Yousaf Goth,24.860326,67.2601385,geocoded_unverified
+C-1,Mini Bus,1,Sadar,24.8641306,67.0168049,geocoded_unverified
+C-1,Mini Bus,2,Lucky Star,24.859848,67.022651,estimated
+C-1,Mini Bus,3,Reejant Plaza,24.8732236,67.0139419,geocoded_unverified
+C-1,Mini Bus,4,Jinnah Hospital,24.8497339,67.0479787,geocoded_unverified
+C-1,Mini Bus,5,Kala Pul,24.8503816,67.0536257,geocoded_unverified
+C-1,Mini Bus,6,Defence Mor,24.8336954,67.0736861,geocoded_unverified
+C-1,Mini Bus,7,Akhtar Colony,24.8373821,67.0738146,geocoded_unverified
+C-1,Mini Bus,8,Qayoomabad,24.823074,67.080696,geocoded_unverified
+C-1,Mini Bus,9,Godam Chorangi,24.861984,67.076642,estimated
+C-1,Mini Bus,10,Chamra Chorangi,24.83527,67.107219,estimated
+C-1,Mini Bus,11,Veta Chorangi,24.841284,67.133741,geocoded_unverified
+C-1,Mini Bus,12,Bilal Colony,24.8478476,67.1342808,geocoded_unverified
+C-1,Mini Bus,13,Bilal Chorangi,24.844202,67.146196,geocoded_unverified
+C-1,Mini Bus,14,Singer Chorangi,24.847085,67.15963,geocoded_unverified
+C-1,Mini Bus,15,K Area,24.883894,67.15019,estimated
+C-1,Mini Bus,16,Darul-Uloom,24.915901,67.102845,estimated
+C-1,Mini Bus,17,36-B,24.844767,67.170413,estimated
+C-1,Mini Bus,18,Zamanabad,24.8424487,67.1811961,geocoded_unverified
+C-1,Mini Bus,19,Landhi 4,24.8394403,67.1844059,geocoded_unverified
+C-1,Mini Bus,20,Babar Market,24.840402,67.183077,estimated
+C-1,Mini Bus,21,Landhi 89,24.8413645,67.1817482,geocoded_unverified
+C-1,Mini Bus,22,Dawood Chorangi,24.8503838,67.2071912,geocoded_unverified
+C-1,Mini Bus,23,Quaidabad,24.866574,67.156004,estimated
+C-1,Mini Bus,24,Manzil Pump,24.858508,67.229387,estimated
+C-1,Mini Bus,25,Bhens Colony Mor,24.874344,67.124982,estimated
+C-1,Mini Bus,26,Shah Lateef Town,24.845328,67.2735,estimated
+C-1,Mini Bus,27,Abdullah Goth,24.8666315,67.2840661,geocoded_unverified
+D-1,Mini Bus,1,Gulshan Hadeed,24.8699988,67.3600518,geocoded_unverified
+D-1,Mini Bus,2,Bacha Jail,24.895327,67.197321,estimated
+D-1,Mini Bus,3,Manzil Pump,24.858508,67.229387,estimated
+D-1,Mini Bus,4,Quaidabad,24.866574,67.156004,estimated
+D-1,Mini Bus,5,Maleer 15,24.878022,67.112935,estimated
+D-1,Mini Bus,6,Kala Board,24.8827634,67.1822471,geocoded_unverified
+D-1,Mini Bus,7,Maleer Halt,24.8782815,67.1776464,geocoded_unverified
+D-1,Mini Bus,8,Airport,24.882779,67.166777,estimated
+D-1,Mini Bus,9,Star Gate,24.8872762,67.1559075,geocoded_unverified
+D-1,Mini Bus,10,Colony Gate,24.886044,67.141048,estimated
+D-1,Mini Bus,11,Natta Khan,24.884082,67.087563,estimated
+D-1,Mini Bus,12,Drigh Road,24.8863153,67.1261891,geocoded_unverified
+D-1,Mini Bus,13,Karsaz,24.8869931,67.0890607,geocoded_unverified
+D-1,Mini Bus,14,National Stadium,24.8928039,67.082938,geocoded_unverified
+D-1,Mini Bus,15,Hasan Square,24.9007046,67.0725224,geocoded_unverified
+D-1,Mini Bus,16,Liaqatabad 10,24.9087931,67.0514557,geocoded_unverified
+D-1,Mini Bus,17,No.4,24.9093394,67.0714041,geocoded_unverified
+D-1,Mini Bus,18,Petrol Pump,24.906112,67.047116,estimated
+D-1,Mini Bus,19,Nazimabad 2,24.9028848,67.0334094,geocoded_unverified
+D-1,Mini Bus,20,Habib Bank,24.8843484,67.0288118,geocoded_unverified
+D-1,Mini Bus,21,Habib Chorangi,24.885351,67.003767,estimated
+D-1,Mini Bus,22,Frontier Mor,24.8863533,66.9787215,geocoded_unverified
+D-1,Mini Bus,23,Metrovils,24.9262752,67.0011993,geocoded_unverified
+D-1,Mini Bus,24,Frontier Colony,24.9291862,67.0055184,geocoded_unverified
+D-1,Mini Bus,25,Mominabad,24.9320284,66.9860273,geocoded_unverified
+D-1,Mini Bus,26,Abidabad,24.9263302,66.9775703,geocoded_unverified
+D-1,Mini Bus,27,Dawood Goth,24.894138,67.025753,estimated
+D-1,Mini Bus,28,Baldia,24.9187786,66.9613949,geocoded_unverified
+D-7,Mini Bus,1,Landhi Majeed Colony 2,24.8346095,67.2367673,geocoded_unverified
+D-7,Mini Bus,2,Muzafarabad Colony,24.9375995,67.0395232,geocoded_unverified
+D-7,Mini Bus,3,Social Security Hospital,24.9479138,67.0059951,geocoded_unverified
+D-7,Mini Bus,4,Gul Ahmed Textile,24.8388225,67.2196912,geocoded_unverified
+D-7,Mini Bus,5,Dawood Chorangi,24.8503838,67.2071912,geocoded_unverified
+D-7,Mini Bus,6,Quaidabad,24.866574,67.156004,estimated
+D-7,Mini Bus,7,Maleer 15,24.878022,67.112935,estimated
+D-7,Mini Bus,8,Kala Board,24.8827634,67.1822471,geocoded_unverified
+D-7,Mini Bus,9,Maleer Halt,24.8782815,67.1776464,geocoded_unverified
+D-7,Mini Bus,10,Airport,24.882779,67.166777,estimated
+D-7,Mini Bus,11,Star Gate,24.8872762,67.1559075,geocoded_unverified
+D-7,Mini Bus,12,Colony Gate,24.886044,67.141048,estimated
+D-7,Mini Bus,13,Natta Khan,24.884082,67.087563,estimated
+D-7,Mini Bus,14,Drigh Road,24.8863153,67.1261891,geocoded_unverified
+D-7,Mini Bus,15,Labour Camp,24.896079,67.120883,estimated
+D-7,Mini Bus,16,Johar Mor,24.9058423,67.1155763,geocoded_unverified
+D-7,Mini Bus,17,Aladeen,24.911734,67.105909,estimated
+D-7,Mini Bus,18,NIPA Chorangi,24.9179068,67.0966529,geocoded_unverified
+D-7,Mini Bus,19,Gulshan Chorangi,24.9200114,67.0948149,geocoded_unverified
+D-7,Mini Bus,20,Fazal Mil/Lucky One,24.9322819,67.0863047,geocoded_unverified
+D-7,Mini Bus,21,Sohrab Goth,24.9505443,67.0897399,geocoded_unverified
+D-7,Mini Bus,22,Al-Asif Square,24.9510215,67.0915684,geocoded_unverified
+D-7,Mini Bus,23,Punjab Adda,24.991521,67.108267,estimated
+D-7,Mini Bus,24,New Sabzi Mandi,24.961107,67.178477,estimated
+D-11,Mini Bus,1,Qayoomabad,24.823074,67.080696,geocoded_unverified
+D-11,Mini Bus,2,Bilal Chorangi,24.844202,67.146196,geocoded_unverified
+D-11,Mini Bus,3,Chamra Chorangi,24.83527,67.107219,estimated
+D-11,Mini Bus,4,Sharafi Goth,24.901753,67.028807,estimated
+D-11,Mini Bus,5,Mills Area,24.85797,67.091116,estimated
+D-11,Mini Bus,6,Mensehra Colony,24.847293,67.176694,estimated
+D-11,Mini Bus,7,Dawood Chorangi,24.8503838,67.2071912,geocoded_unverified
+D-11,Mini Bus,8,Quaidabad,24.866574,67.156004,estimated
+D-11,Mini Bus,9,Maleer 15,24.878022,67.112935,estimated
+D-11,Mini Bus,10,Kala Board,24.8827634,67.1822471,geocoded_unverified
+D-11,Mini Bus,11,Maleer Halt,24.8782815,67.1776464,geocoded_unverified
+D-11,Mini Bus,12,Airport,24.882779,67.166777,estimated
+D-11,Mini Bus,13,Star Gate,24.8872762,67.1559075,geocoded_unverified
+D-11,Mini Bus,14,Colony Gate,24.886044,67.141048,estimated
+D-11,Mini Bus,15,Natta Khan,24.884082,67.087563,estimated
+D-11,Mini Bus,16,Drigh Road,24.8863153,67.1261891,geocoded_unverified
+D-11,Mini Bus,17,Karsaz,24.8869931,67.0890607,geocoded_unverified
+D-11,Mini Bus,18,National Stadium,24.8928039,67.082938,geocoded_unverified
+D-11,Mini Bus,19,Hasan Square,24.9007046,67.0725224,geocoded_unverified
+D-11,Mini Bus,20,Ghareebabad,24.908679,67.041517,geocoded_unverified
+D-11,Mini Bus,21,Liaqatabad 10,24.9087931,67.0514557,geocoded_unverified
+D-11,Mini Bus,22,No.4,24.9093394,67.0714041,geocoded_unverified
+D-11,Mini Bus,23,Petrol Pump,24.906112,67.047116,estimated
+D-11,Mini Bus,24,Nazimabad 2,24.9028848,67.0334094,geocoded_unverified
+D-11,Mini Bus,25,Habib Bank,24.8843484,67.0288118,geocoded_unverified
+D-11,Mini Bus,26,Valika,24.9023977,67.0433515,geocoded_unverified
+D-11,Mini Bus,27,Site Police Station,24.9068299,66.9968733,geocoded_unverified
+D-11,Mini Bus,28,College Mor,24.905586,66.990191,estimated
+D-11,Mini Bus,29,Labour Square,24.9043422,66.9835094,geocoded_unverified
+D-11,Mini Bus,30,Rasheedabad,24.9092267,66.9772739,geocoded_unverified
+D-11,Mini Bus,31,19-D,24.918802,66.9721708,geocoded_unverified
+D-11,Mini Bus,32,Nayi Abadi 8,24.9149739,66.9635541,geocoded_unverified
+D-11,Mini Bus,33,Nayi Abadi 9,24.890263,66.991037,estimated
+D-11,Mini Bus,34,Khaibar Chowk,24.865553,67.018519,geocoded_unverified
+D-11,Mini Bus,35,Itihad Town,24.8389193,67.1841765,geocoded_unverified
+F-11,Mini Bus,1,Bhens Colony,24.8240238,67.2629334,geocoded_unverified
+F-11,Mini Bus,2,Gul Ahmed,24.8842788,67.0811297,geocoded_unverified
+F-11,Mini Bus,3,Dawood Chorangi,24.8503838,67.2071912,geocoded_unverified
+F-11,Mini Bus,4,Landhi 1,24.8224668,67.1337158,geocoded_unverified
+F-11,Mini Bus,5,Korangi No.6,24.8243476,67.1187037,geocoded_unverified
+F-11,Mini Bus,6,Korangi 5½,24.8409501,67.1426163,geocoded_unverified
+F-11,Mini Bus,7,Korangi 5,24.8290525,67.141641,geocoded_unverified
+F-11,Mini Bus,8,Korangi 3,24.8422383,67.1321557,geocoded_unverified
+F-11,Mini Bus,9,Korangi 1,24.8222261,67.1332626,geocoded_unverified
+F-11,Mini Bus,10,Crossing,24.8203204,67.1031734,geocoded_unverified
+F-11,Mini Bus,11,Qayoomabad,24.823074,67.080696,geocoded_unverified
+F-11,Mini Bus,12,Akhtar Colony,24.8373821,67.0738146,geocoded_unverified
+F-11,Mini Bus,13,Defence Mor,24.8336954,67.0736861,geocoded_unverified
+F-11,Mini Bus,14,Kala Pul,24.8503816,67.0536257,geocoded_unverified
+F-11,Mini Bus,15,Gora Qabristan,24.8552149,67.0503499,geocoded_unverified
+F-11,Mini Bus,16,Nursery,24.8719317,67.078799,geocoded_unverified
+F-11,Mini Bus,17,Tariq Road,24.8666858,67.0548706,geocoded_unverified
+F-11,Mini Bus,18,Jail Chorangi,24.890792,67.061079,geocoded_unverified
+F-11,Mini Bus,19,Askari Park,24.8946639,67.0632976,geocoded_unverified
+F-11,Mini Bus,20,Hasan Square,24.9007046,67.0725224,geocoded_unverified
+F-11,Mini Bus,21,Urdu College,24.9130813,67.0912676,geocoded_unverified
+F-11,Mini Bus,22,NIPA Chorangi,24.9179068,67.0966529,geocoded_unverified
+F-11,Mini Bus,23,Gulshan Chorangi,24.9200114,67.0948149,geocoded_unverified
+F-11,Mini Bus,24,Fazal Mil/Lucky One,24.9322819,67.0863047,geocoded_unverified
+F-11,Mini Bus,25,KMC Cardio Hospital,24.91737,67.069385,estimated
+F-11,Mini Bus,26,Water Pump,24.935298,67.074495,estimated
+F-11,Mini Bus,27,Gulberg,24.9276226,67.068098,geocoded_unverified
+F-11,Mini Bus,28,Piyala Hotel,24.937957,67.06688,estimated
+F-11,Mini Bus,29,Peoples Chorangi,24.9482907,67.0656618,geocoded_unverified
+F-11,Mini Bus,30,DC Office,24.950064,67.03628,estimated
+F-11,Mini Bus,31,Sakhi Hasan,24.957175,67.0543476,geocoded_unverified
+F-11,Mini Bus,32,Qalandaria Chowk,24.9595579,67.0500548,geocoded_unverified
+F-11,Mini Bus,33,Nusrat Bhutto Colony,24.9624416,67.047952,geocoded_unverified
+F-11,Mini Bus,34,Mianwali Colony,24.966964,67.042565,estimated
+F-11,Mini Bus,35,Naya Nazimabad,24.9714864,67.0371773,geocoded_unverified
+F-11,Mini Bus,36,Pakhtunabad,24.963473,67.016222,estimated
+F-11,Mini Bus,37,Garam Chashma,24.9554601,66.9952668,geocoded_unverified
+F-11,Mini Bus,38,Chungi Stop,24.9194279,66.9636693,geocoded_unverified
+G-3,Mini Bus,1,Sachal Goth,24.9533699,67.1316629,geocoded_unverified
+G-3,Mini Bus,2,Marora Goth,24.8875579,67.0503208,geocoded_unverified
+G-3,Mini Bus,3,Safora Goth,24.887558,67.050321,estimated
+G-3,Mini Bus,4,Mosmiat,24.8875579,67.0503208,geocoded_unverified
+G-3,Mini Bus,5,University,24.9125157,67.0919756,geocoded_unverified
+G-3,Mini Bus,6,Safari Park,24.9205008,67.1114464,geocoded_unverified
+G-3,Mini Bus,7,NIPA Chorangi,24.9179068,67.0966529,geocoded_unverified
+G-3,Mini Bus,8,Urdu College,24.9130813,67.0912676,geocoded_unverified
+G-3,Mini Bus,9,Hasan Square,24.9007046,67.0725224,geocoded_unverified
+G-3,Mini Bus,10,Askari Park,24.8946639,67.0632976,geocoded_unverified
+G-3,Mini Bus,11,New Town,24.892728,67.062188,estimated
+G-3,Mini Bus,12,Jail Chorangi,24.890792,67.061079,geocoded_unverified
+G-3,Mini Bus,13,Jamshed Road,24.8895368,67.047306,geocoded_unverified
+G-3,Mini Bus,14,Guromandar,24.8543031,67.0083172,geocoded_unverified
+G-3,Mini Bus,15,Numaish,24.8730633,67.0364261,geocoded_unverified
+G-3,Mini Bus,16,Taj Complex,24.8679434,67.0304704,geocoded_unverified
+G-3,Mini Bus,17,Sadar,24.8641306,67.0168049,geocoded_unverified
+G-3,Mini Bus,18,Reegal,24.860637,67.024266,geocoded_unverified
+G-3,Mini Bus,19,Burns Road,24.8563183,67.0177523,geocoded_unverified
+G-3,Mini Bus,20,Civil Hospital,24.8594455,67.0116782,geocoded_unverified
+G-3,Mini Bus,21,Light House,24.8523937,67.0064404,geocoded_unverified
+G-3,Mini Bus,22,City Court,24.862544,67.011187,estimated
+G-3,Mini Bus,23,Boulton Market,24.8726942,67.0159333,geocoded_unverified
+G-3,Mini Bus,24,Tower,24.861372,67.002673,estimated
+G-3,Mini Bus,25,Khoja Jamat Khana,24.867227,67.020158,estimated
+G-3,Mini Bus,26,Agrah Taj,24.875579,67.0315996,geocoded_unverified
+G-3,Mini Bus,27,Machar Colony,24.8629434,66.9798579,geocoded_unverified
+G-3,Mini Bus,28,Gulbai,24.8753619,66.9664159,geocoded_unverified
+G-3,Mini Bus,29,Sher Shah,24.888252,66.9835059,geocoded_unverified
+G-3,Mini Bus,30,Muhajir Camp 8½,24.8672235,67.0257691,geocoded_unverified
+G-7,Mini Bus,1,Gulshan Ghazi,24.9352029,66.9757181,geocoded_unverified
+G-7,Mini Bus,2,Nayi Abadi,24.9263056,66.9640339,geocoded_unverified
+G-7,Mini Bus,3,Muhajir Camp 7,24.9075095,66.9638897,geocoded_unverified
+G-7,Mini Bus,4,Muhajir Camp 8,24.897881,66.973698,estimated
+G-7,Mini Bus,5,Sher Shah,24.888252,66.9835059,geocoded_unverified
+G-7,Mini Bus,6,Gulbai,24.8753619,66.9664159,geocoded_unverified
+G-7,Mini Bus,7,Machar Colony,24.8629434,66.9798579,geocoded_unverified
+G-7,Mini Bus,8,Agrah Taj,24.875579,67.0315996,geocoded_unverified
+G-7,Mini Bus,9,Tower,24.861372,67.002673,estimated
+G-7,Mini Bus,10,Jama Cloth Plaza,24.874321,67.034013,estimated
+G-7,Mini Bus,11,Numaish,24.8730633,67.0364261,geocoded_unverified
+G-7,Mini Bus,12,Khudad Colony,24.883065,67.046724,estimated
+G-7,Mini Bus,13,Khalid Bin Waleed Road,24.8777102,67.0588711,geocoded_unverified
+G-7,Mini Bus,14,Bahadurabad,24.8823404,67.0674014,geocoded_unverified
+G-7,Mini Bus,15,Jail Chorangi,24.890792,67.061079,geocoded_unverified
+G-7,Mini Bus,16,New Town,24.892728,67.062188,estimated
+G-7,Mini Bus,17,Askari Park,24.8946639,67.0632976,geocoded_unverified
+G-7,Mini Bus,18,Hasan Square,24.9007046,67.0725224,geocoded_unverified
+G-7,Mini Bus,19,Urdu College,24.9130813,67.0912676,geocoded_unverified
+G-7,Mini Bus,20,NIPA Chorangi,24.9179068,67.0966529,geocoded_unverified
+G-7,Mini Bus,21,Safari Park,24.9205008,67.1114464,geocoded_unverified
+G-7,Mini Bus,22,University,24.9125157,67.0919756,geocoded_unverified
+G-7,Mini Bus,23,Mosmiat,24.8875579,67.0503208,geocoded_unverified
+G-7,Mini Bus,24,DOW Ojha Campus,24.876479,67.034288,estimated
+G-7,Mini Bus,25,Madras Chowk,24.8653996,67.0182554,geocoded_unverified
+G-11,Mini Bus,1,Yousaf Goth,24.860326,67.2601385,geocoded_unverified
+G-11,Mini Bus,2,Itihad Town,24.8389193,67.1841765,geocoded_unverified
+G-11,Mini Bus,3,New Saeedabad,24.9203525,66.9713771,geocoded_unverified
+G-11,Mini Bus,4,Hub River Road,24.8925221,66.9798719,geocoded_unverified
+G-11,Mini Bus,5,Philips,24.907025,66.972092,estimated
+G-11,Mini Bus,6,Poly Technic,24.9215285,66.9643126,geocoded_unverified
+G-11,Mini Bus,7,Site Police Station,24.9068299,66.9968733,geocoded_unverified
+G-11,Mini Bus,8,Bhawani Chali,24.8718886,67.0182195,geocoded_unverified
+G-11,Mini Bus,9,Frontier Mor,24.8863533,66.9787215,geocoded_unverified
+G-11,Mini Bus,10,Badar Chowk,24.9329617,66.9980435,geocoded_unverified
+G-11,Mini Bus,11,Orangi 4,24.9329456,66.9988308,geocoded_unverified
+G-11,Mini Bus,12,Orangi 5,24.938144,67.005069,geocoded_unverified
+G-11,Mini Bus,13,Metro,24.940366,67.007,estimated
+G-11,Mini Bus,14,Banaras,24.9425872,67.0089316,geocoded_unverified
+G-11,Mini Bus,15,Abdullah College,24.9286962,67.025398,geocoded_unverified
+G-11,Mini Bus,16,Board Office,24.9128333,67.0455094,geocoded_unverified
+G-11,Mini Bus,17,KDA,24.918532,67.045468,estimated
+G-11,Mini Bus,18,Ziauddin Hospital,24.9242308,67.045426,geocoded_unverified
+G-11,Mini Bus,19,Musa Colony,24.921768,67.052338,estimated
+G-11,Mini Bus,20,Karimabad,24.9193056,67.0592494,geocoded_unverified
+G-11,Mini Bus,21,Ayesha Manzil,24.9267993,67.0642152,geocoded_unverified
+G-11,Mini Bus,22,Water Pump,24.935298,67.074495,estimated
+G-11,Mini Bus,23,KMC Cardio Hospital,24.91737,67.069385,estimated
+G-11,Mini Bus,24,Fazal Mil,24.8827746,67.0589215,geocoded_unverified
+G-11,Mini Bus,25,Gulshan Chorangi,24.9200114,67.0948149,geocoded_unverified
+G-11,Mini Bus,26,NIPA,24.9173431,67.0958294,geocoded_unverified
+G-11,Mini Bus,27,Safari Park,24.9205008,67.1114464,geocoded_unverified
+G-11,Mini Bus,28,Johar Chorangi,24.920771,67.139922,geocoded_unverified
+G-11,Mini Bus,29,Pehlwan Goth,24.9061411,67.1388139,geocoded_unverified
+G-11,Mini Bus,30,Trauma Center,24.926613,67.141864,estimated
+G-11,Mini Bus,31,Kiran Hospital,24.9470857,67.1449134,geocoded_unverified
+G-17,Mini Bus,1,Mwach Goth,24.922179,66.968913,estimated
+G-17,Mini Bus,2,Rubi Mor,24.9199449,66.963287,geocoded_unverified
+G-17,Mini Bus,3,Saeedabad,24.920111,66.9705409,geocoded_unverified
+G-17,Mini Bus,4,Pareshan Chowk,24.923155,66.972862,estimated
+G-17,Mini Bus,5,Faqeer Colony 10,24.9261986,66.9751834,geocoded_unverified
+G-17,Mini Bus,6,Badar Chowk 4,24.9329617,66.9980435,geocoded_unverified
+G-17,Mini Bus,7,Badar Chowk 5,24.9329617,66.9980435,geocoded_unverified
+G-17,Mini Bus,8,Bacha Khan Chowk,24.9059254,66.9861446,geocoded_unverified
+G-17,Mini Bus,9,Abdullah College,24.9286962,67.025398,geocoded_unverified
+G-17,Mini Bus,10,Board Office,24.9128333,67.0455094,geocoded_unverified
+G-17,Mini Bus,11,Hydri,24.9357019,67.0403276,geocoded_unverified
+G-17,Mini Bus,12,Sakhi Hasan,24.957175,67.0543476,geocoded_unverified
+G-17,Mini Bus,13,Nagan Chorangi,24.9658566,67.0666415,geocoded_unverified
+G-17,Mini Bus,14,Shafique Mor,24.957288,67.078912,estimated
+G-17,Mini Bus,15,Sohrab Goth,24.9505443,67.0897399,geocoded_unverified
+G-17,Mini Bus,16,Al-Asif Square,24.9510215,67.0915684,geocoded_unverified
+G-17,Mini Bus,17,Scout Colony,24.9428021,67.0988568,geocoded_unverified
+G-17,Mini Bus,18,Abul-Hasan Asfahani Road,24.9422124,67.0974575,geocoded_unverified
+G-17,Mini Bus,19,Safari Park,24.9205008,67.1114464,geocoded_unverified
+G-17,Mini Bus,20,University,24.9125157,67.0919756,geocoded_unverified
+G-17,Mini Bus,21,Saforah Goth,24.9505443,67.0897399,geocoded_unverified
+G-17,Mini Bus,22,Gul City,24.9213059,67.025226,geocoded_unverified
+G-19,Mini Bus,1,Chungi Stop,24.9194279,66.9636693,geocoded_unverified
+G-19,Mini Bus,2,Garam Chashma,24.9554601,66.9952668,geocoded_unverified
+G-19,Mini Bus,3,Manghopir,24.948801,67.009489,estimated
+G-19,Mini Bus,4,Kawari Colony,24.9421426,67.0237121,geocoded_unverified
+G-19,Mini Bus,5,Qasba Mor,24.9390864,67.0192293,geocoded_unverified
+G-19,Mini Bus,6,Banaras,24.9425872,67.0089316,geocoded_unverified
+G-19,Mini Bus,7,Valika,24.9023977,67.0433515,geocoded_unverified
+G-19,Mini Bus,8,Habib Bank,24.8843484,67.0288118,geocoded_unverified
+G-19,Mini Bus,9,Bara Board,24.876294,67.025855,estimated
+G-19,Mini Bus,10,Golimar,24.9147859,67.0344836,geocoded_unverified
+G-19,Mini Bus,11,Khamosh Colony,24.911789,67.04297,estimated
+G-19,Mini Bus,12,Dak Khana,24.883084,67.036206,estimated
+G-19,Mini Bus,13,Liaqatabad 10,24.9087931,67.0514557,geocoded_unverified
+G-19,Mini Bus,14,Ghareebabad,24.908679,67.041517,geocoded_unverified
+G-19,Mini Bus,15,Hasan Square,24.9007046,67.0725224,geocoded_unverified
+G-19,Mini Bus,16,Urdu College,24.9130813,67.0912676,geocoded_unverified
+G-19,Mini Bus,17,NIPA,24.9173431,67.0958294,geocoded_unverified
+G-19,Mini Bus,18,Aladeen,24.911734,67.105909,estimated
+G-19,Mini Bus,19,Johar Mor,24.9058423,67.1155763,geocoded_unverified
+G-19,Mini Bus,20,Johar Chorangi,24.920771,67.139922,geocoded_unverified
+G-19,Mini Bus,21,Rabia City,24.9083967,67.130701,geocoded_unverified
+G-19,Mini Bus,22,Pehlwan Goth,24.9061411,67.1388139,geocoded_unverified
+G-19,Mini Bus,23,Gul City,24.9213059,67.025226,geocoded_unverified
+G-19,Mini Bus,24,Mosmiat,24.8875579,67.0503208,geocoded_unverified
+G-19,Mini Bus,25,DOW Ojha Campus,24.876479,67.034288,estimated
+G-19,Mini Bus,26,Madras Chowk,24.8653996,67.0182554,geocoded_unverified
+G-27,Mini Bus,1,Safoora Chorangi,24.9330757,67.1643977,geocoded_unverified
+G-27,Mini Bus,2,PIA Society,24.919608,67.151606,estimated
+G-27,Mini Bus,3,Pehlwan Goth,24.9061411,67.1388139,geocoded_unverified
+G-27,Mini Bus,4,Habib University,24.9051283,67.1385737,geocoded_unverified
+G-27,Mini Bus,5,Johar Chorangi,24.920771,67.139922,geocoded_unverified
+G-27,Mini Bus,6,Continental Bakery,24.922733,67.1165591,geocoded_unverified
+G-27,Mini Bus,7,Safari Park,24.9205008,67.1114464,geocoded_unverified
+G-27,Mini Bus,8,NIPA Chorangi,24.9179068,67.0966529,geocoded_unverified
+G-27,Mini Bus,9,Gulshan Chorangi,24.9200114,67.0948149,geocoded_unverified
+G-27,Mini Bus,10,Fazal Mill,24.9378924,67.0854602,geocoded_unverified
+G-27,Mini Bus,11,Sohrab Goth,24.9505443,67.0897399,geocoded_unverified
+G-27,Mini Bus,12,Shafique Mor,24.957288,67.078912,estimated
+G-27,Mini Bus,13,Bufferzone,24.9622082,67.0695257,geocoded_unverified
+G-27,Mini Bus,14,Peoples Chorangi,24.9482907,67.0656618,geocoded_unverified
+G-27,Mini Bus,15,Dental College,24.94265,67.060186,geocoded_unverified
+G-27,Mini Bus,16,Landi Kotal,24.9357342,67.0566701,geocoded_unverified
+G-27,Mini Bus,17,Ziauddin Hospital,24.9242308,67.045426,geocoded_unverified
+G-27,Mini Bus,18,KDA,24.918532,67.045468,estimated
+G-27,Mini Bus,19,Board Office,24.9128333,67.0455094,geocoded_unverified
+G-27,Mini Bus,20,Abdullah College,24.9286962,67.025398,geocoded_unverified
+G-27,Mini Bus,21,Urdu Chowk,24.935258,66.992229,estimated
+G-27,Mini Bus,22,L Block,24.9382912,67.0538704,geocoded_unverified
+G-27,Mini Bus,23,Jamia Mehmoodia Orangi,24.9243722,66.9682292,geocoded_unverified
+G-27,Mini Bus,24,Eid Gah Mor,24.908447,66.974051,estimated
+G-27,Mini Bus,25,Hub River Road,24.8925221,66.9798719,geocoded_unverified
+H,Mini Bus,1,Lee Market,24.8597993,67.0158198,geocoded_unverified
+H,Mini Bus,2,Pan Mandi,24.8560205,67.012036,geocoded_unverified
+H,Mini Bus,3,Civil Hospital,24.8594455,67.0116782,geocoded_unverified
+H,Mini Bus,4,Sindh Secretariat,24.8563183,67.0177523,geocoded_unverified
+H,Mini Bus,5,High Court,24.8566023,67.0214089,geocoded_unverified
+H,Mini Bus,6,Press Club,24.856084,67.024953,estimated
+H,Mini Bus,7,Zainab Market,24.8555648,67.0284963,geocoded_unverified
+H,Mini Bus,8,Lucky Star,24.859848,67.022651,estimated
+H,Mini Bus,9,Sadar,24.8641306,67.0168049,geocoded_unverified
+H,Mini Bus,10,Rejant Plaza,24.8732236,67.0139419,geocoded_unverified
+H,Mini Bus,11,Jinnah Hospital,24.8497339,67.0479787,geocoded_unverified
+H,Mini Bus,12,Kala Pul,24.8503816,67.0536257,geocoded_unverified
+H,Mini Bus,13,Defence Mor,24.8336954,67.0736861,geocoded_unverified
+H,Mini Bus,14,Akhtar Colony,24.8373821,67.0738146,geocoded_unverified
+H,Mini Bus,15,Qayoomabad,24.823074,67.080696,geocoded_unverified
+H,Mini Bus,16,Crossing,24.8203204,67.1031734,geocoded_unverified
+H,Mini Bus,17,Korangi,24.8169725,67.1016839,geocoded_unverified
+H,Mini Bus,18,Creek,24.8065652,67.1196576,geocoded_unverified
+H,Mini Bus,19,Ibrahim Haidri,24.8527925,66.9942308,geocoded_unverified
+N-4,Mini Bus,1,Islam Nagar Orangi,24.9469777,67.0124426,geocoded_unverified
+N-4,Mini Bus,2,Faqeer Colony,24.9261986,66.9751834,geocoded_unverified
+N-4,Mini Bus,3,Mominabad,24.9320284,66.9860273,geocoded_unverified
+N-4,Mini Bus,4,Metrowel,24.920423,66.994253,geocoded_unverified
+N-4,Mini Bus,5,Frontier Colony,24.9291862,67.0055184,geocoded_unverified
+N-4,Mini Bus,6,Bhawani Chali,24.8718886,67.0182195,geocoded_unverified
+N-4,Mini Bus,7,Site Police Station,24.9068299,66.9968733,geocoded_unverified
+N-4,Mini Bus,8,Ghani Chorangi,24.8927028,66.9885369,geocoded_unverified
+N-4,Mini Bus,9,Sher Shah,24.888252,66.9835059,geocoded_unverified
+N-4,Mini Bus,10,Gulbai,24.8753619,66.9664159,geocoded_unverified
+N-4,Mini Bus,11,Tower,24.861372,67.002673,estimated
+N-4,Mini Bus,12,Keemari,24.8889958,66.9824542,geocoded_unverified
+N-4,Mini Bus,13,Masan Road,24.8732236,67.0139419,geocoded_unverified
+N-4,Mini Bus,14,Sherin Jinnah,24.8173568,66.9957814,geocoded_unverified
+N-4,Mini Bus,15,Shahrah-e-Ghalib,24.8167608,67.0170361,geocoded_unverified
+N-4,Mini Bus,16,Shahrah-e-Firdosi,24.854365,67.00892,estimated
+N-4,Mini Bus,17,Abdullah Shah,24.80951,67.027175,estimated
+N-4,Mini Bus,18,Khayaban-e-Shamsheer,24.8022591,67.0373139,geocoded_unverified
+N-4,Mini Bus,19,Saudi Sifaratkhana,24.8219155,67.0341109,geocoded_unverified
+N-4,Mini Bus,20,Punjab Colony,24.8318846,67.0401417,geocoded_unverified
+N-4,Mini Bus,21,Sun Set Boulevard,24.83279,67.056914,estimated
+N-4,Mini Bus,22,Defence Mor,24.8336954,67.0736861,geocoded_unverified
+N-4,Mini Bus,23,Akhtar Colony,24.8373821,67.0738146,geocoded_unverified
+N-4,Mini Bus,24,Qayoomabad,24.823074,67.080696,geocoded_unverified
+N-4,Mini Bus,25,Korangi Crossing,24.8203204,67.1031734,geocoded_unverified
+N-4,Mini Bus,26,Nasir Colony,24.8225171,67.1276908,geocoded_unverified
+N-4,Mini Bus,27,Chamra Chorangi,24.83527,67.107219,estimated
+N-4,Mini Bus,28,Jinnah Medical College,24.837362,67.122186,estimated
+N-4,Mini Bus,29,Mehran Town,24.8522059,67.1166814,geocoded_unverified
+N-5,Mini Bus,1,Naval Colony,24.889558,67.037032,estimated
+N-5,Mini Bus,2,Fareed Colony,24.937571,66.9819712,geocoded_unverified
+N-5,Mini Bus,3,Urdu Chowk,24.935258,66.992229,estimated
+N-5,Mini Bus,4,Orangi 4,24.9329456,66.9988308,geocoded_unverified
+N-5,Mini Bus,5,Orangi 5,24.938144,67.005069,geocoded_unverified
+N-5,Mini Bus,6,Metro,24.940366,67.007,estimated
+N-5,Mini Bus,7,Banaras,24.9425872,67.0089316,geocoded_unverified
+N-5,Mini Bus,8,Valika,24.9023977,67.0433515,geocoded_unverified
+N-5,Mini Bus,9,Habib Bank,24.8843484,67.0288118,geocoded_unverified
+N-5,Mini Bus,10,Ghani Chorangi,24.8927028,66.9885369,geocoded_unverified
+N-5,Mini Bus,11,Sher Shah,24.888252,66.9835059,geocoded_unverified
+N-5,Mini Bus,12,Gulbai,24.8753619,66.9664159,geocoded_unverified
+N-5,Mini Bus,13,Tower,24.861372,67.002673,estimated
+N-5,Mini Bus,14,PIDC,24.846516,67.0248435,geocoded_unverified
+N-5,Mini Bus,15,Cantt Station,24.8431369,67.0378751,geocoded_unverified
+N-5,Mini Bus,16,Jinnah Hospital,24.8497339,67.0479787,geocoded_unverified
+N-5,Mini Bus,17,Kala Pul,24.8503816,67.0536257,geocoded_unverified
+N-5,Mini Bus,18,Defence Mor,24.8336954,67.0736861,geocoded_unverified
+N-5,Mini Bus,19,Akhtar Colony,24.8373821,67.0738146,geocoded_unverified
+N-5,Mini Bus,20,Qayoomabad,24.823074,67.080696,geocoded_unverified
+N-5,Mini Bus,21,Godam Chorangi,24.861984,67.076642,estimated
+N-5,Mini Bus,22,Chamra Chorangi,24.83527,67.107219,estimated
+N-5,Mini Bus,23,Veta Chorangi,24.841284,67.133741,geocoded_unverified
+N-5,Mini Bus,24,Bilal Colony,24.8478476,67.1342808,geocoded_unverified
+SL,Mini Bus,1,Saddar,24.8636044,67.0242606,geocoded_unverified
+SL,Mini Bus,2,Lucky Star,24.859848,67.022651,estimated
+SL,Mini Bus,3,Jinnah Hospital,24.8497339,67.0479787,geocoded_unverified
+SL,Mini Bus,4,Cantt Mor,24.82954,67.042836,estimated
+SL,Mini Bus,5,COD,24.888657,67.108437,estimated
+SL,Mini Bus,6,Kala Pul,24.8503816,67.0536257,geocoded_unverified
+SL,Mini Bus,7,Defence Mor,24.8336954,67.0736861,geocoded_unverified
+SL,Mini Bus,8,Akhtar Colony,24.8373821,67.0738146,geocoded_unverified
+SL,Mini Bus,9,Qayoomabad,24.823074,67.080696,geocoded_unverified
+SL,Mini Bus,10,Korangi Crossing,24.8203204,67.1031734,geocoded_unverified
+SL,Mini Bus,11,Nasir Jump,24.821033,67.1252059,geocoded_unverified
+SL,Mini Bus,12,Korangi 1-6,24.8804958,67.14379,geocoded_unverified
+SL,Mini Bus,13,Chiragh Hotel,24.8370005,67.1801744,geocoded_unverified
+SL,Mini Bus,14,Landhi 4,24.8394403,67.1844059,geocoded_unverified
+SL,Mini Bus,15,Babar Market,24.840402,67.183077,estimated
+SL,Mini Bus,16,Landhi 89,24.8413645,67.1817482,geocoded_unverified
+W-11,Mini Bus,1,Ahsanabad,24.879104,67.065401,estimated
+W-11,Mini Bus,2,New Karachi Allah Wali Chorangi,24.9339997,67.0771757,geocoded_unverified
+W-11,Mini Bus,3,5 Number Stop,24.9185865,67.0310843,geocoded_unverified
+W-11,Mini Bus,4,Godhra,24.8688508,67.0152195,geocoded_unverified
+W-11,Mini Bus,5,Shafiq Mor,24.9582,67.078191,estimated
+W-11,Mini Bus,6,Al Noor Mor,24.909698,67.05248,estimated
+W-11,Mini Bus,7,Sohrab Goth,24.9505443,67.0897399,geocoded_unverified
+W-11,Mini Bus,8,Ancholi,24.9447754,67.0795328,geocoded_unverified
+W-11,Mini Bus,9,Water Pump,24.935298,67.074495,estimated
+W-11,Mini Bus,10,Aisha Manzil,24.9265667,67.065173,geocoded_unverified
+W-11,Mini Bus,11,Karimabad,24.9193056,67.0592494,geocoded_unverified
+W-11,Mini Bus,12,Liaqatabad 10,24.9087931,67.0514557,geocoded_unverified
+W-11,Mini Bus,13,Dak Khana,24.883084,67.036206,estimated
+W-11,Mini Bus,14,Teen Hati,24.886358,67.038978,estimated
+W-11,Mini Bus,15,Jahangir Road,24.8946604,66.993678,geocoded_unverified
+W-11,Mini Bus,16,Guru Mandar,24.8543031,67.0083172,geocoded_unverified
+W-11,Mini Bus,17,Numaish,24.8730633,67.0364261,geocoded_unverified
+W-11,Mini Bus,18,Seven Day Hospital,24.8667087,67.0265277,geocoded_unverified
+W-11,Mini Bus,19,Tibet Center,24.862532,67.0213033,geocoded_unverified
+W-11,Mini Bus,20,Radio Pakistan,24.8602855,67.0184288,geocoded_unverified
+W-11,Mini Bus,21,Jama Cloth,24.8584177,67.0140248,geocoded_unverified
+W-11,Mini Bus,22,Light House,24.8523937,67.0064404,geocoded_unverified
+W-11,Mini Bus,23,City Court,24.862544,67.011187,estimated
+W-11,Mini Bus,24,Boulton Market,24.8726942,67.0159333,geocoded_unverified
+W-11,Mini Bus,25,Memon Masjid,24.848007,66.997401,estimated
+W-11,Mini Bus,26,Tower,24.861372,67.002673,estimated
+W-11,Mini Bus,27,Native Jetty,24.862945,67.020117,estimated
+W-11,Mini Bus,28,Jackson Market,24.8233196,66.9788695,geocoded_unverified
+W-11,Mini Bus,29,Keamari,24.821889,66.9840531,geocoded_unverified
+W-18,Mini Bus,1,Baba Mor,24.9219,66.965949,estimated
+W-18,Mini Bus,2,Rahmania Mor,24.9243722,66.9682292,geocoded_unverified
+W-18,Mini Bus,3,W9 Stop,24.9194279,66.9636693,geocoded_unverified
+W-18,Mini Bus,4,Ajmer Nagri,24.9991716,67.0543708,geocoded_unverified
+W-18,Mini Bus,5,Baradari,24.984127,67.057277,estimated
+W-18,Mini Bus,6,Disco Mor,24.949381,67.070189,estimated
+W-18,Mini Bus,7,UP Mor,24.9734821,67.0667382,geocoded_unverified
+W-18,Mini Bus,8,Nagan Chorangi,24.9658566,67.0666415,geocoded_unverified
+W-18,Mini Bus,9,Sohrab Goth,24.9505443,67.0897399,geocoded_unverified
+W-18,Mini Bus,10,NIPA,24.9173431,67.0958294,geocoded_unverified
+W-18,Mini Bus,11,Aladeen Park,24.8703602,67.0958906,geocoded_unverified
+W-18,Mini Bus,12,Millennium Mall,24.9011536,67.1158148,geocoded_unverified
+W-18,Mini Bus,13,Drigh Road,24.8863153,67.1261891,geocoded_unverified
+W-18,Mini Bus,14,Natha Khan,24.8848113,67.1361423,geocoded_unverified
+W-18,Mini Bus,15,Star Gate,24.8872762,67.1559075,geocoded_unverified
+W-18,Mini Bus,16,Airport,24.882779,67.166777,estimated
+W-18,Mini Bus,17,Malir Halt,24.8782815,67.1776464,geocoded_unverified
+W-18,Mini Bus,18,Kala Board,24.8827634,67.1822471,geocoded_unverified
+W-18,Mini Bus,19,Quaidabad,24.866574,67.156004,estimated
+W-18,Mini Bus,20,Dawood Chorangi,24.8503838,67.2071912,geocoded_unverified
+W-18,Mini Bus,21,Sher Pao,24.837285,67.208195,estimated
+W-18,Mini Bus,22,Lalabad,24.824186,67.2091981,geocoded_unverified
+W-18,Mini Bus,23,Rehri Goth,24.8158871,67.2281223,geocoded_unverified
+W-22,Mini Bus,1,Chungi Stop,24.9194279,66.9636693,geocoded_unverified
+W-22,Mini Bus,2,Baba Mor,24.9219,66.965949,estimated
+W-22,Mini Bus,3,Rahmania Mor,24.9243722,66.9682292,geocoded_unverified
+W-22,Mini Bus,4,W9 Stop,24.9194279,66.9636693,geocoded_unverified
+W-22,Mini Bus,5,Ajmer Nagri,24.9991716,67.0543708,geocoded_unverified
+W-22,Mini Bus,6,Baradari,24.984127,67.057277,estimated
+W-22,Mini Bus,7,Disco Mor,24.949381,67.070189,estimated
+W-22,Mini Bus,8,Jamia Masjid Al Falahiya Sector 10,24.959849,67.024467,estimated
+W-22,Mini Bus,9,Anda Mor,24.9646823,67.0536277,geocoded_unverified
+W-22,Mini Bus,10,Qalandaria Chowk,24.9595579,67.0500548,geocoded_unverified
+W-22,Mini Bus,11,Kati Pahari,24.9440737,67.0314766,geocoded_unverified
+W-22,Mini Bus,12,Pahar Ganj,24.941144,67.0272792,geocoded_unverified
+W-22,Mini Bus,13,Abdullah College,24.9286962,67.025398,geocoded_unverified
+W-22,Mini Bus,14,Board Office,24.9128333,67.0455094,geocoded_unverified
+W-22,Mini Bus,15,Nazimabad 7,24.9086387,67.0377219,geocoded_unverified
+W-22,Mini Bus,16,Petrol Pump,24.906112,67.047116,estimated
+W-22,Mini Bus,17,Liaqatabad 4,24.9088012,67.0459282,geocoded_unverified
+W-22,Mini Bus,18,Liaqatabad 10,24.9087931,67.0514557,geocoded_unverified
+W-22,Mini Bus,19,Ghareebabad,24.908679,67.041517,geocoded_unverified
+W-22,Mini Bus,20,Hasan Square,24.9007046,67.0725224,geocoded_unverified
+W-22,Mini Bus,21,Askari Park,24.8946639,67.0632976,geocoded_unverified
+W-22,Mini Bus,22,Jail Chorangi,24.890792,67.061079,geocoded_unverified
+W-22,Mini Bus,23,Khalid Bin Waleed Road,24.8777102,67.0588711,geocoded_unverified
+W-22,Mini Bus,24,Allah Waali Chorangi,24.874821,67.068835,estimated
+W-22,Mini Bus,25,Nursery,24.8719317,67.078799,geocoded_unverified
+W-22,Mini Bus,26,Gora Qabristan,24.8552149,67.0503499,geocoded_unverified
+W-22,Mini Bus,27,Kala Pul,24.8503816,67.0536257,geocoded_unverified
+W-22,Mini Bus,28,Defence Mor,24.8336954,67.0736861,geocoded_unverified
+W-22,Mini Bus,29,Akhtar Colony,24.8373821,67.0738146,geocoded_unverified
+W-22,Mini Bus,30,Qayoomabad,24.823074,67.080696,geocoded_unverified
+W-22,Mini Bus,31,Shah Bhatai Colony,24.828323,67.095011,estimated
+W-22,Mini Bus,32,Double Road Korangi 2½,24.8335712,67.1093262,geocoded_unverified
+W-25,Mini Bus,1,Khameso Goth,25.0062664,67.0859992,geocoded_unverified
+W-25,Mini Bus,2,Sindhi Hotel,24.9045237,67.0963339,geocoded_unverified
+W-25,Mini Bus,3,5 Number,24.9028848,67.0334094,geocoded_unverified
+W-25,Mini Bus,4,Saba Cinema,24.9867486,67.0857887,geocoded_unverified
+W-25,Mini Bus,5,Gabol Town,24.9662573,67.0874563,geocoded_unverified
+W-25,Mini Bus,6,Godhra,24.8688508,67.0152195,geocoded_unverified
+W-25,Mini Bus,7,Bismillah Hotel,24.8664136,67.0228977,geocoded_unverified
+W-25,Mini Bus,8,UP Mor,24.9734821,67.0667382,geocoded_unverified
+W-25,Mini Bus,9,Nagan Chorangi,24.9658566,67.0666415,geocoded_unverified
+W-25,Mini Bus,10,Sakhi Hasan,24.957175,67.0543476,geocoded_unverified
+W-25,Mini Bus,11,Hydri,24.9357019,67.0403276,geocoded_unverified
+W-25,Mini Bus,12,Board Office,24.9128333,67.0455094,geocoded_unverified
+W-25,Mini Bus,13,Abdullah College,24.9286962,67.025398,geocoded_unverified
+W-25,Mini Bus,14,Banaras,24.9425872,67.0089316,geocoded_unverified
+W-25,Mini Bus,15,Metro,24.940366,67.007,estimated
+W-25,Mini Bus,16,Orangi 5,24.938144,67.005069,geocoded_unverified
+W-25,Mini Bus,17,ZMC,24.9420496,66.9983031,geocoded_unverified
+W-25,Mini Bus,18,Nishan-e-Haider,24.9472562,66.9941289,geocoded_unverified
+W-25,Mini Bus,19,Islam Chowk,24.9276828,66.9677923,geocoded_unverified
+W-25,Mini Bus,20,Daba Mor,24.944306,66.971089,estimated
+W-25,Mini Bus,21,Raees Amrohi,24.9609285,66.9743851,geocoded_unverified
+W-25,Mini Bus,22,Tori Chowk,24.963139,66.966939,estimated
+W-25,Mini Bus,23,Khyber Chowk,24.9653497,66.9594937,geocoded_unverified
+W-25,Mini Bus,24,Qabail Chowk,24.9385256,67.0614313,geocoded_unverified
+W-25,Mini Bus,25,Itihad Town,24.8389193,67.1841765,geocoded_unverified
+W-55,Mini Bus,1,Khaibarabad,24.9437348,67.1206228,geocoded_unverified
+W-55,Mini Bus,2,Gulshan Bahar,24.938,67.090279,estimated
+W-55,Mini Bus,3,German School,24.9322645,67.0599358,geocoded_unverified
+W-55,Mini Bus,4,Faisal Chowk,24.938869,67.034696,estimated
+W-55,Mini Bus,5,Qatar Hospital,24.9454742,67.0094571,geocoded_unverified
+W-55,Mini Bus,6,Orangi 1,24.9541494,66.9964577,geocoded_unverified
+W-55,Mini Bus,7,Qasba Mor,24.9390864,67.0192293,geocoded_unverified
+W-55,Mini Bus,8,Banaras,24.9425872,67.0089316,geocoded_unverified
+W-55,Mini Bus,9,Abdullah College,24.9286962,67.025398,geocoded_unverified
+W-55,Mini Bus,10,Board Office,24.9128333,67.0455094,geocoded_unverified
+W-55,Mini Bus,11,KDA,24.918532,67.045468,estimated
+W-55,Mini Bus,12,Haidri,24.912898,67.073517,estimated
+W-55,Mini Bus,13,2K Stop,24.9491313,67.0527188,geocoded_unverified
+W-55,Mini Bus,14,Sakhi Hasan,24.957175,67.0543476,geocoded_unverified
+W-55,Mini Bus,15,Nagan Chorangi,24.9658566,67.0666415,geocoded_unverified
+W-55,Mini Bus,16,UP Mor,24.9734821,67.0667382,geocoded_unverified
+W-55,Mini Bus,17,Saleem Center,24.979969,67.06608,estimated
+W-55,Mini Bus,18,Power House,24.9871996,67.0651589,geocoded_unverified
+W-55,Mini Bus,19,2 Minute,24.999079,67.0644087,geocoded_unverified
+W-55,Mini Bus,20,4K Chorangi,25.00646,67.064436,geocoded_unverified
+W-55,Mini Bus,21,Surjani KDA,25.0262684,67.0619383,geocoded_unverified
+W-55,Mini Bus,22,Khuda Ki Basti,25.0326153,67.0937426,geocoded_unverified
+W-55,Mini Bus,23,New Lyari,24.9556206,67.1084819,geocoded_unverified
+X-8,Mini Bus,1,Itihad Town,24.8389193,67.1841765,geocoded_unverified
+X-8,Mini Bus,2,Dawood Goth,24.894138,67.025753,estimated
+X-8,Mini Bus,3,Naval Colony,24.889558,67.037032,estimated
+X-8,Mini Bus,4,Mwach Goth,24.922179,66.968913,estimated
+X-8,Mini Bus,5,Hub River Road,24.8925221,66.9798719,geocoded_unverified
+X-8,Mini Bus,6,Shershah,24.8891407,66.9852962,geocoded_unverified
+X-8,Mini Bus,7,Gulbai,24.8753619,66.9664159,geocoded_unverified
+X-8,Mini Bus,8,Mauripur Road,24.876573,66.9639223,geocoded_unverified
+X-8,Mini Bus,9,ICI Bridge,24.8452044,66.9962612,geocoded_unverified
+X-8,Mini Bus,10,Kharadar,24.8500499,66.9943642,geocoded_unverified
+X-8,Mini Bus,11,Tower,24.861372,67.002673,estimated
+X-8,Mini Bus,12,Keemari,24.8889958,66.9824542,geocoded_unverified
+X-8,Mini Bus,13,Masan Road,24.8732236,67.0139419,geocoded_unverified
+X-8,Mini Bus,14,Sherin Jinnah Colony,24.8611698,67.0190285,geocoded_unverified
+X-8,Mini Bus,15,Shahrah-e-Firdosi,24.854365,67.00892,estimated
+X-8,Mini Bus,16,Abdullah Shah Ghazi,24.856901,67.0163631,geocoded_unverified
+X-8,Mini Bus,17,26th Street,24.8079508,67.0368399,geocoded_unverified
+X-8,Mini Bus,18,Khayaban-e-Shamsheer,24.8022591,67.0373139,geocoded_unverified
+X-8,Mini Bus,19,Saba Avenue,24.8016272,67.0380963,geocoded_unverified
+X-8,Mini Bus,20,Khayaban-e-Itihad,24.812351,67.059396,estimated
+X-8,Mini Bus,21,Qayoomabad,24.823074,67.080696,geocoded_unverified
+X-8,Mini Bus,22,Godam Chorangi,24.861984,67.076642,estimated
+X-8,Mini Bus,23,Chamra Chorangi,24.83527,67.107219,estimated
+X-8,Mini Bus,24,Veta Chorangi,24.841284,67.133741,geocoded_unverified
+X-8,Mini Bus,25,Bilal Colony,24.8478476,67.1342808,geocoded_unverified
+X-8,Mini Bus,26,Bilal Chorangi,24.844202,67.146196,geocoded_unverified
+X-8,Mini Bus,27,Singer Chorangi,24.847085,67.15963,geocoded_unverified
+X-8,Mini Bus,28,K Area,24.883894,67.15019,estimated
+X-8,Mini Bus,29,Darul-Uloom,24.915901,67.102845,estimated
+X-8,Mini Bus,30,36-B,24.844767,67.170413,estimated
+X-8,Mini Bus,31,Zamanabad,24.8424487,67.1811961,geocoded_unverified
+X-8,Mini Bus,32,Landhi 4,24.8394403,67.1844059,geocoded_unverified
+X-8,Mini Bus,33,Babar Market,24.840402,67.183077,estimated
+X-8,Mini Bus,34,Landhi 89,24.8413645,67.1817482,geocoded_unverified
+X-8,Mini Bus,35,Dawood Chorangi,24.8503838,67.2071912,geocoded_unverified
+X-8,Mini Bus,36,Mehran Highway,24.880741,67.136065,estimated
+X-8,Mini Bus,37,Rohri Goth,24.9110991,67.0649395,geocoded_unverified
+X-10,Mini Bus,1,Itihad Town,24.8389193,67.1841765,geocoded_unverified
+X-10,Mini Bus,2,Muhajir Camp,24.9075095,66.9638897,geocoded_unverified
+X-10,Mini Bus,3,Shershah,24.8891407,66.9852962,geocoded_unverified
+X-10,Mini Bus,4,Ghani Chorangi,24.8927028,66.9885369,geocoded_unverified
+X-10,Mini Bus,5,Habib Bank,24.8843484,67.0288118,geocoded_unverified
+X-10,Mini Bus,6,Nazimabad 2,24.9028848,67.0334094,geocoded_unverified
+X-10,Mini Bus,7,Petrol Pump,24.906112,67.047116,estimated
+X-10,Mini Bus,8,Liaqatabad 4,24.9088012,67.0459282,geocoded_unverified
+X-10,Mini Bus,9,Liaqatabad 10,24.9087931,67.0514557,geocoded_unverified
+X-10,Mini Bus,10,Dakhana,24.897604,67.038736,estimated
+X-10,Mini Bus,11,3 Hatti,24.8916589,67.0436876,geocoded_unverified
+X-10,Mini Bus,12,Guru Mandar,24.8543031,67.0083172,geocoded_unverified
+X-10,Mini Bus,13,Numaish,24.8730633,67.0364261,geocoded_unverified
+X-10,Mini Bus,14,Sadar,24.8641306,67.0168049,geocoded_unverified
+X-10,Mini Bus,15,Mehran Hotel,24.8518703,67.0337149,geocoded_unverified
+X-10,Mini Bus,16,Cantt Station,24.8431369,67.0378751,geocoded_unverified
+X-10,Mini Bus,17,Race Course,24.877225,67.071455,estimated
+X-10,Mini Bus,18,Dehli Colony,24.8319055,67.0431537,geocoded_unverified
+X-10,Mini Bus,19,Gizri,24.8202404,67.04929,geocoded_unverified
+X-10,Mini Bus,20,Misri Shah,24.7992167,67.0696917,geocoded_unverified
+X-23,Mini Bus,1,Fareed Colony,24.937571,66.9819712,geocoded_unverified
+X-23,Mini Bus,2,Faqeer Colony,24.9261986,66.9751834,geocoded_unverified
+X-23,Mini Bus,3,Orangi 10,24.9489777,67.002487,geocoded_unverified
+X-23,Mini Bus,4,No.4,24.9093394,67.0714041,geocoded_unverified
+X-23,Mini Bus,5,Mominabad,24.9320284,66.9860273,geocoded_unverified
+X-23,Mini Bus,6,Frontier,24.8863533,66.9787215,geocoded_unverified
+X-23,Mini Bus,7,Site Area,24.9073523,67.0082631,geocoded_unverified
+X-23,Mini Bus,8,Valika,24.9023977,67.0433515,geocoded_unverified
+X-23,Mini Bus,9,Habib Bank,24.8843484,67.0288118,geocoded_unverified
+X-23,Mini Bus,10,Nazimabad 2,24.9028848,67.0334094,geocoded_unverified
+X-23,Mini Bus,11,Petrol Pump,24.906112,67.047116,estimated
+X-23,Mini Bus,12,Liaqatabad 4,24.9088012,67.0459282,geocoded_unverified
+X-23,Mini Bus,13,Liaqatabad 10,24.9087931,67.0514557,geocoded_unverified
+X-23,Mini Bus,14,Ghareebabad,24.908679,67.041517,geocoded_unverified
+X-23,Mini Bus,15,Hasan Square,24.9007046,67.0725224,geocoded_unverified
+X-23,Mini Bus,16,Askari Park,24.8946639,67.0632976,geocoded_unverified
+X-23,Mini Bus,17,Bahadurabad,24.8823404,67.0674014,geocoded_unverified
+X-23,Mini Bus,18,Tariq Road,24.8666858,67.0548706,geocoded_unverified
+X-23,Mini Bus,19,Mehmoodabad,24.8540578,67.0739147,geocoded_unverified
+X-23,Mini Bus,20,Manzoor Colony,24.8502545,67.0884543,geocoded_unverified
+X-23,Mini Bus,21,Qayoomabad,24.823074,67.080696,geocoded_unverified
+X-23,Mini Bus,22,Chamra Chorangi,24.83527,67.107219,estimated
+X-23,Mini Bus,23,Bilal Colony,24.8478476,67.1342808,geocoded_unverified
+X-23,Mini Bus,24,Hashim Goth,24.9397099,67.2449145,geocoded_unverified
+Z-2,Mini Bus,1,Gulshan Ghazi,24.9352029,66.9757181,geocoded_unverified
+Z-2,Mini Bus,2,Fareed Colony,24.937571,66.9819712,geocoded_unverified
+Z-2,Mini Bus,3,Orangi 10,24.9489777,67.002487,geocoded_unverified
+Z-2,Mini Bus,4,Orangi 5,24.938144,67.005069,geocoded_unverified
+Z-2,Mini Bus,5,Banaras,24.9425872,67.0089316,geocoded_unverified
+Z-2,Mini Bus,6,Habib Bank,24.8843484,67.0288118,geocoded_unverified
+Z-2,Mini Bus,7,Bara Board,24.876294,67.025855,estimated
+Z-2,Mini Bus,8,Garden,24.8682398,67.0202317,geocoded_unverified
+Z-2,Mini Bus,9,Maki Masjid,24.867007,67.023799,estimated
+Z-2,Mini Bus,10,Jublee,24.866185,67.018518,estimated
+Z-2,Mini Bus,11,Sadar,24.8641306,67.0168049,geocoded_unverified
+Z-2,Mini Bus,12,Mehran Hotel,24.8518703,67.0337149,geocoded_unverified
+Z-2,Mini Bus,13,Cantt Station,24.8431369,67.0378751,geocoded_unverified
+Z-2,Mini Bus,14,Punjab Colony,24.8318846,67.0401417,geocoded_unverified
+Z-2,Mini Bus,15,Khayaban-e-Ghalib,24.7846406,67.0795449,geocoded_unverified
+Z-2,Mini Bus,16,Khayaban-e-Shaheed,24.8212301,67.0762669,geocoded_unverified
+Z-18,Mini Bus,1,Fareed Colony,24.937571,66.9819712,geocoded_unverified
+Z-18,Mini Bus,2,Gulshan Ghazi,24.9352029,66.9757181,geocoded_unverified
+Z-18,Mini Bus,3,Jangal School,24.925105,66.970616,estimated
+Z-18,Mini Bus,4,Saeedabad,24.920111,66.9705409,geocoded_unverified
+Z-18,Mini Bus,5,Mwach Mor,24.91381,66.967215,estimated
+Z-18,Mini Bus,6,Muhajir Camp,24.9075095,66.9638897,geocoded_unverified
+Z-18,Mini Bus,7,Shershah,24.8891407,66.9852962,geocoded_unverified
+Z-18,Mini Bus,8,Gulbai Chowk,24.8751126,66.9703917,geocoded_unverified
+Z-18,Mini Bus,9,Khoja Jamat Khana,24.867227,67.020158,estimated
+Z-18,Mini Bus,10,Kharadar,24.8500499,66.9943642,geocoded_unverified
+Z-18,Mini Bus,11,Kakri Ground,24.8563007,66.9992906,geocoded_unverified
+Z-18,Mini Bus,12,Lee Market,24.8597993,67.0158198,geocoded_unverified
+Z-18,Mini Bus,13,Purana Haji Camp,24.8680015,67.0067615,geocoded_unverified
+Z-18,Mini Bus,14,Ranchor Lane,24.8619871,67.0174794,geocoded_unverified
+Z-18,Mini Bus,15,Ramswami,24.8675593,67.0146223,geocoded_unverified
+Z-18,Mini Bus,16,Garden,24.8682398,67.0202317,geocoded_unverified
+Z-18,Mini Bus,17,Raiksar,24.867327,67.021565,estimated
+Z-18,Mini Bus,18,Bismillah Hotel,24.8664136,67.0228977,geocoded_unverified
+Z-18,Mini Bus,19,Bara Board,24.876294,67.025855,estimated
+Z-18,Mini Bus,20,Habib Bank,24.8843484,67.0288118,geocoded_unverified
+Z-18,Mini Bus,21,Valika,24.9023977,67.0433515,geocoded_unverified
+Z-18,Mini Bus,22,Banaras,24.9425872,67.0089316,geocoded_unverified
+Z-18,Mini Bus,23,Orangi 5,24.938144,67.005069,geocoded_unverified
+Z-18,Mini Bus,24,Nishan-e-Haider,24.9472562,66.9941289,geocoded_unverified
+Z-18,Mini Bus,25,Orangi 11½,24.9414236,66.9950769,geocoded_unverified
+Z-18,Mini Bus,26,Islam Chowk,24.9276828,66.9677923,geocoded_unverified
+Z-18,Mini Bus,27,Noori Chowk,24.9191608,67.0630722,geocoded_unverified
+Z-18,Mini Bus,28,Itihad Town,24.8389193,67.1841765,geocoded_unverified
+16,Mini Bus,1,Sadar,24.8641306,67.0168049,geocoded_unverified
+16,Mini Bus,2,Jutt Lane,24.8767249,67.0233099,geocoded_unverified
+16,Mini Bus,3,Gora Qabristan,24.8552149,67.0503499,geocoded_unverified
+16,Mini Bus,4,Nursery,24.8719317,67.078799,geocoded_unverified
+16,Mini Bus,5,Baloch Colony,24.879462,67.078849,estimated
+16,Mini Bus,6,Karsaz,24.8869931,67.0890607,geocoded_unverified
+16,Mini Bus,7,Drigh Road,24.8863153,67.1261891,geocoded_unverified
+16,Mini Bus,8,Natha Khan,24.8848113,67.1361423,geocoded_unverified
+16,Mini Bus,9,Colony Gate,24.886044,67.141048,estimated
+16,Mini Bus,10,Star Gate,24.8872762,67.1559075,geocoded_unverified
+16,Mini Bus,11,Airport,24.882779,67.166777,estimated
+16,Mini Bus,12,Maleer Halt,24.8782815,67.1776464,geocoded_unverified
+16,Mini Bus,13,Kala Board,24.8827634,67.1822471,geocoded_unverified
+16,Mini Bus,14,Maleer 15,24.878022,67.112935,estimated
+16,Mini Bus,15,Quaidabad,24.866574,67.156004,estimated
+16,Mini Bus,16,Bacha Jail,24.895327,67.197321,estimated
+16,Mini Bus,17,Bhens Colony Mor,24.874344,67.124982,estimated
+16,Mini Bus,18,Bhens Colony 5,24.916584,67.058536,estimated
+16,Mini Bus,19,Bhens Colony 6,24.9457834,67.0647391,geocoded_unverified
+16,Mini Bus,20,Bhens Colony 9,24.9470829,67.0665955,geocoded_unverified
+Marwat,Coach,1,Hawksbay Beach,24.8897314,66.9030798,geocoded_unverified
+Marwat,Coach,2,Pakistan Marine Academy Maripur,24.8669367,66.9326569,geocoded_unverified
+Marwat,Coach,3,Truck Adda Maripur,24.8752332,66.9430615,geocoded_unverified
+Marwat,Coach,4,PAF Masroor Base,24.8945613,66.945057,geocoded_unverified
+Marwat,Coach,5,Gulbai,24.8753619,66.9664159,geocoded_unverified
+Marwat,Coach,6,Agra Taj,24.8714305,66.9784055,geocoded_unverified
+Marwat,Coach,7,ICI Bridge,24.8452044,66.9962612,geocoded_unverified
+Marwat,Coach,8,Tower,24.861372,67.002673,estimated
+Marwat,Coach,9,Paper Market,24.8543605,67.0088032,geocoded_unverified
+Marwat,Coach,10,Bolton Market,24.8507404,67.0001432,geocoded_unverified
+Marwat,Coach,11,Light House,24.8523937,67.0064404,geocoded_unverified
+Marwat,Coach,12,Civil Hospital,24.8594455,67.0116782,geocoded_unverified
+Marwat,Coach,13,Jama Cloth,24.8584177,67.0140248,geocoded_unverified
+Marwat,Coach,14,Burns Road,24.8563183,67.0177523,geocoded_unverified
+Marwat,Coach,15,Amma Tower,24.8649954,67.0255231,geocoded_unverified
+Marwat,Coach,16,Numaish,24.8730633,67.0364261,geocoded_unverified
+Marwat,Coach,17,Khudad Colony,24.883065,67.046724,estimated
+Marwat,Coach,18,Noorani Kabab House,24.9084234,67.0551722,geocoded_unverified
+Marwat,Coach,19,Allah Wali Chorangi,24.9220077,67.0638717,geocoded_unverified
+Marwat,Coach,20,Nursery,24.8719317,67.078799,geocoded_unverified
+Marwat,Coach,21,Habitt/Fine House,24.9062104,67.0664966,geocoded_unverified
+Marwat,Coach,22,Baloch Colony Pull,24.87176,67.0797974,geocoded_unverified
+Marwat,Coach,23,Karsaz Mor,24.8869931,67.0890607,geocoded_unverified
+Marwat,Coach,24,Karsaz Market,24.8764489,67.1011936,geocoded_unverified
+Marwat,Coach,25,Drigh Road,24.8863153,67.1261891,geocoded_unverified
+Marwat,Coach,26,Malir Halt,24.8782815,67.1776464,geocoded_unverified
+Marwat,Coach,27,Malir 15,24.8813461,67.1902072,geocoded_unverified
+Marwat,Coach,28,Malir Nadi,24.877313,67.116915,estimated
+Marwat,Coach,29,Quaidabad,24.866574,67.156004,estimated
+Marwat,Coach,30,Dawood Chorangi,24.8503838,67.2071912,geocoded_unverified
+Marwat,Coach,31,Future Colony,24.8558803,67.2035705,geocoded_unverified
+Marwat,Coach,32,Murtaza Chorangi,24.83148,67.118606,geocoded_unverified
+Marwat,Coach,33,Jamia DarulUloom,24.837841,67.132401,estimated
+Marwat,Coach,34,Indus Chorangi,24.865513,67.119232,estimated
+Marwat,Coach,35,Bilal Chorangi,24.844202,67.146196,geocoded_unverified
+Marwat,Coach,36,Shan Chorangi,24.839032,67.123091,estimated
+Marwat,Coach,37,Brooks Chorangi,24.833862,67.099985,geocoded_unverified
+Marwat,Coach,38,Sadiq Jam Bridge,24.8314622,67.0840036,geocoded_unverified
+Marwat,Coach,39,Qayumabad,24.82743,67.0785584,geocoded_unverified
+Marwat,Coach,40,Akhtar Colony,24.8373821,67.0738146,geocoded_unverified
+Marwat,Coach,41,Defence Mor,24.8336954,67.0736861,geocoded_unverified
+Marwat,Coach,42,Khayaban-e-Shahbaz,24.8154335,67.0681698,geocoded_unverified
+Marwat,Coach,43,Khayaban-e-Badar,24.8083751,67.0572186,geocoded_unverified
+Marwat,Coach,44,26th Street,24.8079508,67.0368399,geocoded_unverified
+Marwat,Coach,45,Abdullah Shah Ghazi,24.856901,67.0163631,geocoded_unverified
+Marwat,Coach,46,South City Hospital,24.814304,67.0225082,geocoded_unverified
+Marwat,Coach,47,Bilawal Chorangi,24.8123188,67.0200174,geocoded_unverified
+Marwat,Coach,48,Shireen Jinnah Colony,24.8173568,66.9957814,geocoded_unverified
+Bilal,Coach,1,Itihad Town,24.8389193,67.1841765,geocoded_unverified
+Bilal,Coach,2,Fareed Colony,24.937571,66.9819712,geocoded_unverified
+Bilal,Coach,3,Urdu Chowk,24.935258,66.992229,estimated
+Bilal,Coach,4,Orangi 10,24.9489777,67.002487,geocoded_unverified
+Bilal,Coach,5,No.5,24.945782,67.005709,estimated
+Bilal,Coach,6,Banaras,24.9425872,67.0089316,geocoded_unverified
+Bilal,Coach,7,Habib Bank,24.8843484,67.0288118,geocoded_unverified
+Bilal,Coach,8,Nazimabad 2,24.9028848,67.0334094,geocoded_unverified
+Bilal,Coach,9,Petrol Pump Chorangi,24.905843,67.039669,estimated
+Bilal,Coach,10,Liaqatabad 4,24.9088012,67.0459282,geocoded_unverified
+Bilal,Coach,11,No.10,24.9388874,67.0434365,geocoded_unverified
+Bilal,Coach,12,Ghareebabad,24.908679,67.041517,geocoded_unverified
+Bilal,Coach,13,Hasan Square,24.9007046,67.0725224,geocoded_unverified
+Bilal,Coach,14,Askari Park,24.8946639,67.0632976,geocoded_unverified
+Bilal,Coach,15,Jail Chorangi,24.890792,67.061079,geocoded_unverified
+Bilal,Coach,16,Tariq Road,24.8666858,67.0548706,geocoded_unverified
+Bilal,Coach,17,Hill Park,24.8835093,67.0770026,geocoded_unverified
+Bilal,Coach,18,Baloch Colony,24.879462,67.078849,estimated
+Bilal,Coach,19,Qayoomabad,24.823074,67.080696,geocoded_unverified
+Bilal,Coach,20,Korangi Industrial Area,24.8285823,67.1118299,geocoded_unverified
+Bilal,Coach,21,Chamra Chorangi,24.83527,67.107219,estimated
+Bilal,Coach,22,Mansehra Colony,24.875639,67.139889,estimated
+Bilal,Coach,23,Dawood Chorangi,24.8503838,67.2071912,geocoded_unverified
+Bilal,Coach,24,Gul Ahmed,24.8842788,67.0811297,geocoded_unverified
+Bilal,Coach,25,Labour Square,24.9043422,66.9835094,geocoded_unverified
+Bilal,Coach,26,Landhi,24.905907,67.040279,estimated
+Bilal,Coach,27,BMDF Colony,24.8974055,67.0569534,geocoded_unverified
+Gulistan,Coach,1,Bhitayabad,24.8528564,67.0176726,geocoded_unverified
+Gulistan,Coach,2,Habib University,24.9051283,67.1385737,geocoded_unverified
+Gulistan,Coach,3,Johar Chorangi,24.920771,67.139922,geocoded_unverified
+Gulistan,Coach,4,Johar Mor,24.9058423,67.1155763,geocoded_unverified
+Gulistan,Coach,5,NIPA Chorangi,24.9179068,67.0966529,geocoded_unverified
+Gulistan,Coach,6,Hasan Square,24.9007046,67.0725224,geocoded_unverified
+Gulistan,Coach,7,New Town,24.892728,67.062188,estimated
+Gulistan,Coach,8,Jail Chorangi,24.890792,67.061079,geocoded_unverified
+Gulistan,Coach,9,Numaish,24.8730633,67.0364261,geocoded_unverified
+Gulistan,Coach,10,MA Jinnah Road,24.8611698,67.0190285,geocoded_unverified
+Gulistan,Coach,11,Tower,24.861372,67.002673,estimated
+Gulistan,Coach,12,"Bahria Complex (1,2,3)",24.8438429,67.0026402,geocoded_unverified
+Gulistan,Coach,13,American Embassy,24.844249,67.031067,estimated
+Gulistan,Coach,14,Mai Kolachi Road,24.8381867,67.0109826,geocoded_unverified
+Gulistan,Coach,15,Boat Basin,24.8268001,67.0263713,geocoded_unverified
+Gulistan,Coach,16,Bilawal Chorangi,24.8123188,67.0200174,geocoded_unverified
+Gulistan,Coach,17,South City Hospital,24.814304,67.0225082,geocoded_unverified
+Gulistan,Coach,18,Abdullah Shah Ghazi,24.856901,67.0163631,geocoded_unverified
+Gulistan,Coach,19,Sea View,24.8252664,67.0427374,geocoded_unverified
+Gulistan,Coach,20,Saudi Embassy,24.8167137,67.051722,geocoded_unverified
+Gulistan,Coach,21,Sultan Masjid,24.8109122,67.0583186,geocoded_unverified
+Ilyas,Coach,1,Landhi 1,24.8224668,67.1337158,geocoded_unverified
+Ilyas,Coach,2,Chaawal Godam,24.831057,67.149649,estimated
+Ilyas,Coach,3,Landhi 6,24.8396467,67.1655814,geocoded_unverified
+Ilyas,Coach,4,Korangi 6,24.8240715,67.1063726,geocoded_unverified
+Ilyas,Coach,5,Korangi 1,24.8222261,67.1332626,geocoded_unverified
+Ilyas,Coach,6,Crossing,24.8203204,67.1031734,geocoded_unverified
+Ilyas,Coach,7,Qayoomabad,24.823074,67.080696,geocoded_unverified
+Ilyas,Coach,8,Akhtar Colony,24.8373821,67.0738146,geocoded_unverified
+Ilyas,Coach,9,Defence,24.8328496,67.0630248,geocoded_unverified
+Ilyas,Coach,10,Punjab Colony,24.8318846,67.0401417,geocoded_unverified
+Ilyas,Coach,11,Cantt Post Office,24.8436842,67.0373955,geocoded_unverified
+Ilyas,Coach,12,PIDC,24.846516,67.0248435,geocoded_unverified
+Ilyas,Coach,13,Light House,24.8523937,67.0064404,geocoded_unverified
+Ilyas,Coach,14,City Court,24.862544,67.011187,estimated
+Ilyas,Coach,15,Boulton Market,24.8726942,67.0159333,geocoded_unverified
+Ilyas,Coach,16,Tower,24.861372,67.002673,estimated
+Ilyas,Coach,17,Gulbai,24.8753619,66.9664159,geocoded_unverified
+Ilyas,Coach,18,Shershah,24.8891407,66.9852962,geocoded_unverified
+Ilyas,Coach,19,Hub River Road,24.8925221,66.9798719,geocoded_unverified
+Ilyas,Coach,20,Saeedabad,24.920111,66.9705409,geocoded_unverified
+Ilyas,Coach,21,Itihad Town,24.8389193,67.1841765,geocoded_unverified
+Masood,Coach,1,Bhains Colony,24.8240238,67.2629334,geocoded_unverified
+Masood,Coach,2,Labour Square,24.9043422,66.9835094,geocoded_unverified
+Masood,Coach,3,Manzil Pump,24.858508,67.229387,estimated
+Masood,Coach,4,Quaidabad,24.866574,67.156004,estimated
+Masood,Coach,5,Malir 15,24.8813461,67.1902072,geocoded_unverified
+Masood,Coach,6,Malir Halt,24.8782815,67.1776464,geocoded_unverified
+Masood,Coach,7,Jinnah Avenue,24.90615,67.171085,estimated
+Masood,Coach,8,Race Course Road,24.9340185,67.1645242,geocoded_unverified
+Masood,Coach,9,Safoora Chorangi,24.9330757,67.1643977,geocoded_unverified
+Masood,Coach,10,Karachi University,24.924131,67.125456,estimated
+Masood,Coach,11,NED University,24.9333355,67.1111129,geocoded_unverified
+Masood,Coach,12,NIPA Chorangi,24.9179068,67.0966529,geocoded_unverified
+Masood,Coach,13,Gulshan Chorangi,24.9200114,67.0948149,geocoded_unverified
+Masood,Coach,14,Lucky One,24.9322819,67.0863047,geocoded_unverified
+Masood,Coach,15,Sohrab Goth Chorangi,24.9505443,67.0897399,geocoded_unverified
+Masood,Coach,16,Nagan Chorangi,24.9658566,67.0666415,geocoded_unverified
+Masood,Coach,17,Power House Chorangi,24.9857105,67.0656828,geocoded_unverified
+Masood,Coach,18,2 Minute Chorangi,24.996085,67.065059,estimated
+Masood,Coach,19,4K Chorangi,25.00646,67.064436,geocoded_unverified
+Masood,Coach,20,Surjani KDA Chorangi,25.0180939,67.0635958,geocoded_unverified
+Masood,Coach,21,Khuda Ki Basti,25.0326153,67.0937426,geocoded_unverified
+Khan,Coach,1,Abdullah Chowk,24.9765446,66.9914682,geocoded_unverified
+Khan,Coach,2,Surjani KDA,25.0262684,67.0619383,geocoded_unverified
+Khan,Coach,3,4K Chorangi,25.00646,67.064436,geocoded_unverified
+Khan,Coach,4,2 Minute Chorangi,24.996085,67.065059,estimated
+Khan,Coach,5,Power House Chorangi,24.9857105,67.0656828,geocoded_unverified
+Khan,Coach,6,Saleem Center,24.979969,67.06608,estimated
+Khan,Coach,7,UP Mor,24.9734821,67.0667382,geocoded_unverified
+Khan,Coach,8,Nagan Chorangi,24.9658566,67.0666415,geocoded_unverified
+Khan,Coach,9,Sakhi Hasan,24.957175,67.0543476,geocoded_unverified
+Khan,Coach,10,Five Star Chorangi,24.9420586,67.0462594,geocoded_unverified
+Khan,Coach,11,Hyderi,24.9359667,67.0402481,geocoded_unverified
+Khan,Coach,12,Board Office,24.9128333,67.0455094,geocoded_unverified
+Khan,Coach,13,Nazimabad Petrol Pump,24.9010804,67.033516,geocoded_unverified
+Khan,Coach,14,Nazimabad 1,24.946074,67.0540512,geocoded_unverified
+Khan,Coach,15,Golimar Chorangi,24.9147859,67.0344836,geocoded_unverified
+Khan,Coach,16,Lasbela,24.8858107,67.032284,geocoded_unverified
+Khan,Coach,17,Patel Para,24.885394,67.0345126,geocoded_unverified
+Khan,Coach,18,Numaish,24.8730633,67.0364261,geocoded_unverified
+Khan,Coach,19,MA Jinnah Road,24.8611698,67.0190285,geocoded_unverified
+Khan,Coach,20,Tower,24.861372,67.002673,estimated
+Khan,Coach,21,American Embassy,24.844249,67.031067,estimated
+Khan,Coach,22,Boat Basin,24.8268001,67.0263713,geocoded_unverified
+Khan,Coach,23,Schon Circle,24.8274523,67.0348843,geocoded_unverified
+Khan,Coach,24,2 Talwar,24.8210342,67.0341425,geocoded_unverified
+Khan,Coach,25,Abdullah Shah Ghazi,24.856901,67.0163631,geocoded_unverified
+Mashriq,Coach,1,Muzafarabad Colony,24.9375995,67.0395232,geocoded_unverified
+Mashriq,Coach,2,Landhi,24.905907,67.040279,estimated
+Mashriq,Coach,3,Gul Ahmed,24.8842788,67.0811297,geocoded_unverified
+Mashriq,Coach,4,Dawood Chorangi,24.8503838,67.2071912,geocoded_unverified
+Mashriq,Coach,5,Mansehra Colony,24.875639,67.139889,estimated
+Mashriq,Coach,6,Singer Chorangi,24.847085,67.15963,geocoded_unverified
+Mashriq,Coach,7,Chamra Chorangi,24.83527,67.107219,estimated
+Mashriq,Coach,8,Qayoomabad,24.823074,67.080696,geocoded_unverified
+Mashriq,Coach,9,Akhtar Colony,24.8373821,67.0738146,geocoded_unverified
+Mashriq,Coach,10,Defence Mor,24.8336954,67.0736861,geocoded_unverified
+Mashriq,Coach,11,Kala Pul,24.8503816,67.0536257,geocoded_unverified
+Mashriq,Coach,12,Jinnah Hospital,24.8497339,67.0479787,geocoded_unverified
+Mashriq,Coach,13,Saddar,24.8636044,67.0242606,geocoded_unverified
+Mashriq,Coach,14,Maki Masjid,24.867007,67.023799,estimated
+Mashriq,Coach,15,Garden,24.8682398,67.0202317,geocoded_unverified
+Mashriq,Coach,16,Bara Board,24.876294,67.025855,estimated
+Mashriq,Coach,17,Habib Bank,24.8843484,67.0288118,geocoded_unverified
+Mashriq,Coach,18,Valika,24.9023977,67.0433515,geocoded_unverified
+Mashriq,Coach,19,Metrovill,24.922267,67.0007257,geocoded_unverified
+Mashriq,Coach,20,Mominabad,24.9320284,66.9860273,geocoded_unverified
+Mashriq,Coach,21,Faqeer Colony,24.9261986,66.9751834,geocoded_unverified
+Mashriq,Coach,22,Itihad Town,24.8389193,67.1841765,geocoded_unverified
+Muslim,Coach,1,Steel Town,24.845368,67.264924,estimated
+Muslim,Coach,2,Pipri,24.881843,67.01869,estimated
+Muslim,Coach,3,Quaidabad,24.866574,67.156004,estimated
+Muslim,Coach,4,Malir 15,24.8813461,67.1902072,geocoded_unverified
+Muslim,Coach,5,Malir Halt,24.8782815,67.1776464,geocoded_unverified
+Muslim,Coach,6,Airport,24.882779,67.166777,estimated
+Muslim,Coach,7,Drigh Road,24.8863153,67.1261891,geocoded_unverified
+Muslim,Coach,8,Karsaz,24.8869931,67.0890607,geocoded_unverified
+Muslim,Coach,9,Baloch Pul,24.879462,67.08393,estimated
+Muslim,Coach,10,Nursery,24.8719317,67.078799,geocoded_unverified
+Muslim,Coach,11,Gora Qabristan,24.8552149,67.0503499,geocoded_unverified
+Muslim,Coach,12,Regent Plaza,24.8547761,67.0398156,geocoded_unverified
+Muslim,Coach,13,Jinnah Hospital,24.8497339,67.0479787,geocoded_unverified
+Muslim,Coach,14,Cantt Station,24.8431369,67.0378751,geocoded_unverified
+Muslim,Coach,15,PIDC,24.846516,67.0248435,geocoded_unverified
+Muslim,Coach,16,Light House,24.8523937,67.0064404,geocoded_unverified
+Muslim,Coach,17,City Court,24.862544,67.011187,estimated
+Muslim,Coach,18,Boulton Market,24.8726942,67.0159333,geocoded_unverified
+Muslim,Coach,19,Tower,24.861372,67.002673,estimated
+Muslim,Coach,20,Shereen Jinnah Colony,24.8827977,67.0520859,geocoded_unverified
+New Afridi,Coach,1,Bhains Colony,24.8240238,67.2629334,geocoded_unverified
+New Afridi,Coach,2,Jumma Goth,24.918244,67.1094305,geocoded_unverified
+New Afridi,Coach,3,Mansehra Colony,24.875639,67.139889,estimated
+New Afridi,Coach,4,Hospital Chorangi,24.9008944,67.0725878,geocoded_unverified
+New Afridi,Coach,5,Dawood Chorangi,24.8503838,67.2071912,geocoded_unverified
+New Afridi,Coach,6,Murtaza Chorangi,24.83148,67.118606,geocoded_unverified
+New Afridi,Coach,7,Indus Chorangi,24.865513,67.119232,estimated
+New Afridi,Coach,8,Bilal Chorangi,24.844202,67.146196,geocoded_unverified
+New Afridi,Coach,9,Shan Chorangi,24.839032,67.123091,estimated
+New Afridi,Coach,10,Brooks Chorangi,24.833862,67.099985,geocoded_unverified
+New Afridi,Coach,11,KPT Interchange,24.8794556,67.0651418,geocoded_unverified
+New Afridi,Coach,12,Nadra Mega Center DHA,24.8362586,67.0704277,geocoded_unverified
+New Afridi,Coach,13,Gold Mark Shipping Mall,24.8372356,67.0681863,geocoded_unverified
+New Afridi,Coach,14,Sun Set Boulevard,24.83279,67.056914,estimated
+New Afridi,Coach,15,Punjab Chorangi,24.831885,67.040142,geocoded_unverified
+New Afridi,Coach,16,Schon Circle,24.8274523,67.0348843,geocoded_unverified
+New Afridi,Coach,17,Tower,24.861372,67.002673,estimated
+New Afridi,Coach,18,IC,24.8873333,67.043823,geocoded_unverified
+New Afridi,Coach,19,Baldia Bridge,24.9187786,66.9613949,geocoded_unverified
+New Afridi,Coach,20,Meezan Head Office,24.8811175,66.9730071,geocoded_unverified
+New Afridi,Coach,21,Sher Shah Chowk,24.8876906,66.9826159,geocoded_unverified
+New Afridi,Coach,22,Ghani Chorangi,24.8927028,66.9885369,geocoded_unverified
+New Afridi,Coach,23,Rasheedabad,24.9092267,66.9772739,geocoded_unverified
+New Afridi,Coach,24,Siemens Chorangi,24.9023102,67.000009,geocoded_unverified
+New Afridi,Coach,25,Habib Bank Chorangi,24.90231,67.000009,estimated
+New Afridi,Coach,26,Merroville,24.9023102,67.000009,geocoded_unverified
+New Afridi,Coach,27,Khyber Gate,24.8894876,66.9858624,geocoded_unverified
+New Afridi,Coach,28,Mominabad,24.9320284,66.9860273,geocoded_unverified
+New Afridi,Coach,29,Faqeer Colony,24.9261986,66.9751834,geocoded_unverified
+New Afridi,Coach,30,Gulshan-e-Ghazi,24.9352029,66.9757181,geocoded_unverified
+Super Hasanzai,Coach,1,New Sabzi Mandi,24.961107,67.178477,estimated
+Super Hasanzai,Coach,2,Jamali Pull,24.930897,67.125381,estimated
+Super Hasanzai,Coach,3,Maymar Mor,24.983804,67.104824,estimated
+Super Hasanzai,Coach,4,Sohrab Goth,24.9505443,67.0897399,geocoded_unverified
+Super Hasanzai,Coach,5,Lucky One,24.9322819,67.0863047,geocoded_unverified
+Super Hasanzai,Coach,6,Gulshan Chorangi,24.9200114,67.0948149,geocoded_unverified
+Super Hasanzai,Coach,7,NIPA Chorangi,24.9179068,67.0966529,geocoded_unverified
+Super Hasanzai,Coach,8,Hasan Square,24.9007046,67.0725224,geocoded_unverified
+Super Hasanzai,Coach,9,Old Sabzi Mandi,24.9017058,67.063124,geocoded_unverified
+Super Hasanzai,Coach,10,Jail Chorangi,24.890792,67.061079,geocoded_unverified
+Super Hasanzai,Coach,11,Tariq Road,24.8666858,67.0548706,geocoded_unverified
+Super Hasanzai,Coach,12,Shahrah-e-Qaideen,24.8584488,67.0596866,geocoded_unverified
+Super Hasanzai,Coach,13,Nursery,24.8719317,67.078799,geocoded_unverified
+Super Hasanzai,Coach,14,Shahrah-e-Faisal,24.8528941,67.0348209,geocoded_unverified
+Super Hasanzai,Coach,15,FTC,24.8582766,67.0517932,geocoded_unverified
+Super Hasanzai,Coach,16,Jinnah Hospital,24.8497339,67.0479787,geocoded_unverified
+Super Hasanzai,Coach,17,Railway Cantt Station,24.841656,67.040774,estimated
+Super Hasanzai,Coach,18,Teen Talwar,24.8335775,67.0335694,geocoded_unverified
+Super Hasanzai,Coach,19,Do Talwar,24.8210182,67.0340956,geocoded_unverified
+Super Hasanzai,Coach,20,South City Hospital,24.814304,67.0225082,geocoded_unverified
+Super Hasanzai,Coach,21,Bilawal Chorangi,24.8123188,67.0200174,geocoded_unverified
+Super Hasanzai,Coach,22,Shereen Jinnah Colony,24.8827977,67.0520859,geocoded_unverified
+7 Star,Coach,1,Orangi Zahoor Chowk 11½,,,missing
+7 Star,Coach,2,No.5,24.945782,67.005709,estimated
+7 Star,Coach,3,Banaras,24.9425872,67.0089316,geocoded_unverified
+7 Star,Coach,4,Habib Bank,24.8843484,67.0288118,geocoded_unverified
+7 Star,Coach,5,Nazimabad 2,24.9028848,67.0334094,geocoded_unverified
+7 Star,Coach,6,Petrol Pump,24.906112,67.047116,estimated
+7 Star,Coach,7,Liaqatabad 4,24.9088012,67.0459282,geocoded_unverified
+7 Star,Coach,8,No.10,24.9388874,67.0434365,geocoded_unverified
+7 Star,Coach,9,Ghareebabad,24.908679,67.041517,geocoded_unverified
+7 Star,Coach,10,Hasan Square,24.9007046,67.0725224,geocoded_unverified
+7 Star,Coach,11,National Stadium,24.8928039,67.082938,geocoded_unverified
+7 Star,Coach,12,Karsaz,24.8869931,67.0890607,geocoded_unverified
+7 Star,Coach,13,Drigh Road,24.8863153,67.1261891,geocoded_unverified
+7 Star,Coach,14,Natha Khan,24.8848113,67.1361423,geocoded_unverified
+7 Star,Coach,15,Airport,24.882779,67.166777,estimated
+7 Star,Coach,16,Kala Board,24.8827634,67.1822471,geocoded_unverified
+7 Star,Coach,17,Lal Masjid,24.891884,67.192786,estimated
+7 Star,Coach,18,Tanki,24.86891,67.189069,estimated
+7 Star,Coach,19,Saoodabad,24.9010045,67.2033252,geocoded_unverified
+7 Star,Coach,20,Khokhrapar,24.9040971,67.211932,geocoded_unverified
+Sheraz,Coach,1,Malir Cantt,24.9519357,67.2262313,geocoded_unverified
+Sheraz,Coach,2,Race Course,24.877225,67.071455,estimated
+Sheraz,Coach,3,Saforah Goth,24.9505443,67.0897399,geocoded_unverified
+Sheraz,Coach,4,Mosmiat,24.8875579,67.0503208,geocoded_unverified
+Sheraz,Coach,5,University,24.9125157,67.0919756,geocoded_unverified
+Sheraz,Coach,6,Safari Park,24.9205008,67.1114464,geocoded_unverified
+Sheraz,Coach,7,NIPA,24.9173431,67.0958294,geocoded_unverified
+Sheraz,Coach,8,Urdu College,24.9130813,67.0912676,geocoded_unverified
+Sheraz,Coach,9,Hasan Square,24.9007046,67.0725224,geocoded_unverified
+Sheraz,Coach,10,Askari Park,24.8946639,67.0632976,geocoded_unverified
+Sheraz,Coach,11,Jail Chorangi,24.890792,67.061079,geocoded_unverified
+Sheraz,Coach,12,Islamia College,24.881928,67.048753,estimated
+Sheraz,Coach,13,Numaish,24.8730633,67.0364261,geocoded_unverified
+Sheraz,Coach,14,Taj Complex,24.8679434,67.0304704,geocoded_unverified
+Sheraz,Coach,15,Plaza,24.8732236,67.0139419,geocoded_unverified
+Sheraz,Coach,16,Jama Cloth,24.8584177,67.0140248,geocoded_unverified
+Sheraz,Coach,17,Light House,24.8523937,67.0064404,geocoded_unverified
+Sheraz,Coach,18,City Court,24.862544,67.011187,estimated
+Sheraz,Coach,19,Boulton Market,24.8726942,67.0159333,geocoded_unverified
+Sheraz,Coach,20,Tower,24.861372,67.002673,estimated
+Sheraz,Coach,21,Kharadar,24.8500499,66.9943642,geocoded_unverified
+Sheraz,Coach,22,IC,24.8873333,67.043823,geocoded_unverified
+Sheraz,Coach,23,Agrah Taj,24.875579,67.0315996,geocoded_unverified
+Sheraz,Coach,24,Machar Colony,24.8629434,66.9798579,geocoded_unverified
+Sheraz,Coach,25,Gulbai,24.8753619,66.9664159,geocoded_unverified
+Sheraz,Coach,26,Truck Adda Mauripur Graks,24.8752332,66.9430615,geocoded_unverified
+Sheraz,Coach,27,Mauripur Village,24.881044,66.920963,estimated
+Sheraz,Coach,28,500 Quarters,24.873485,66.989549,estimated
+Sheraz,Coach,29,Musharaf Colony,24.8717372,67.0360366,geocoded_unverified
+MashAllah,Coach,1,Hijrat Colony,24.8381354,67.0236,geocoded_unverified
+MashAllah,Coach,2,Sultanabad,24.8926416,67.0331514,geocoded_unverified
+MashAllah,Coach,3,Tower,24.861372,67.002673,estimated
+MashAllah,Coach,4,Boulton Market,24.8726942,67.0159333,geocoded_unverified
+MashAllah,Coach,5,Light House,24.8523937,67.0064404,geocoded_unverified
+MashAllah,Coach,6,Jama Cloth,24.8584177,67.0140248,geocoded_unverified
+MashAllah,Coach,7,Plaza,24.8732236,67.0139419,geocoded_unverified
+MashAllah,Coach,8,Maki Masjid,24.867007,67.023799,estimated
+MashAllah,Coach,9,Garden,24.8682398,67.0202317,geocoded_unverified
+MashAllah,Coach,10,Raiksar,24.867327,67.021565,estimated
+MashAllah,Coach,11,Bismillah Hotel,24.8664136,67.0228977,geocoded_unverified
+MashAllah,Coach,12,Bara Board,24.876294,67.025855,estimated
+MashAllah,Coach,13,Habib Bank,24.8843484,67.0288118,geocoded_unverified
+MashAllah,Coach,14,Valika,24.9023977,67.0433515,geocoded_unverified
+MashAllah,Coach,15,Banaras,24.9425872,67.0089316,geocoded_unverified
+MashAllah,Coach,16,Metro,24.940366,67.007,estimated
+MashAllah,Coach,17,Orangi 5,24.938144,67.005069,geocoded_unverified
+MashAllah,Coach,18,Orangi 12,24.9469517,67.0117382,geocoded_unverified
+MashAllah,Coach,19,Orangi 13,24.9494816,67.0070378,geocoded_unverified
+MashAllah,Coach,20,Orangi 14,24.9565875,66.9971596,geocoded_unverified
+MashAllah,Coach,21,Khairabad,24.861042,67.0010066,geocoded_unverified
+Abdullah,Coach,1,Itihad Town,24.8389193,67.1841765,geocoded_unverified
+Abdullah,Coach,2,Saeedabad 9,24.9213627,66.9673851,geocoded_unverified
+Abdullah,Coach,3,Saeedabad 8,24.9194279,66.9636693,geocoded_unverified
+Abdullah,Coach,4,Gulshan Ghazi Mor,24.923948,66.9793321,geocoded_unverified
+Abdullah,Coach,5,Bismillah Chowk,24.9267014,66.9683401,geocoded_unverified
+Abdullah,Coach,6,Nayi Abadi,24.9263056,66.9640339,geocoded_unverified
+Abdullah,Coach,7,Jangal School,24.925105,66.970616,estimated
+Abdullah,Coach,8,19-D,24.918802,66.9721708,geocoded_unverified
+Abdullah,Coach,9,Baldia 7,24.9188131,66.9619827,geocoded_unverified
+Abdullah,Coach,10,Muhajir Camp 4,24.9143157,66.9634312,geocoded_unverified
+Abdullah,Coach,11,Shershah,24.8891407,66.9852962,geocoded_unverified
+Abdullah,Coach,12,Gulbai,24.8753619,66.9664159,geocoded_unverified
+Abdullah,Coach,13,Machar Colony,24.8629434,66.9798579,geocoded_unverified
+Abdullah,Coach,14,Agrah Taj,24.875579,67.0315996,geocoded_unverified
+Abdullah,Coach,15,IC,24.8873333,67.043823,geocoded_unverified
+Abdullah,Coach,16,Kharadar,24.8500499,66.9943642,geocoded_unverified
+Abdullah,Coach,17,Tower,24.861372,67.002673,estimated
+Abdullah,Coach,18,Mai Kolachi Road,24.8381867,67.0109826,geocoded_unverified
+Abdullah,Coach,19,Schon Circle,24.8274523,67.0348843,geocoded_unverified
+Abdullah,Coach,20,Punjab Chorangi,24.831885,67.040142,geocoded_unverified
+Abdullah,Coach,21,Sun Set Boulevard,24.83279,67.056914,estimated
+Abdullah,Coach,22,Defence Mor,24.8336954,67.0736861,geocoded_unverified
+Abdullah,Coach,23,Akhtar Colony,24.8373821,67.0738146,geocoded_unverified
+Abdullah,Coach,24,Qayoomabad,24.823074,67.080696,geocoded_unverified
+Abdullah,Coach,25,Korangi Crossing,24.8203204,67.1031734,geocoded_unverified
+Abdullah,Coach,26,Nasir Jump,24.821033,67.1252059,geocoded_unverified
+Abdullah,Coach,27,Korangi 2½,24.8290525,67.141641,geocoded_unverified
+Abdullah,Coach,28,Korangi 3,24.8422383,67.1321557,geocoded_unverified
+Abdullah,Coach,29,Korangi 4,24.8240715,67.1063726,geocoded_unverified
+Abdullah,Coach,30,Korangi 5,24.8290525,67.141641,geocoded_unverified
+Abdullah,Coach,31,Korangi 6,24.8240715,67.1063726,geocoded_unverified
+Abdullah,Coach,32,Landhi 6,24.8396467,67.1655814,geocoded_unverified
+Abdullah,Coach,33,Chirgh Hotel,24.840506,67.173665,estimated
+Abdullah,Coach,34,Babar Market,24.840402,67.183077,estimated
+Abdullah,Coach,35,Landhi 89,24.8413645,67.1817482,geocoded_unverified
+Abdullah,Coach,36,Dawood Chorangi,24.8503838,67.2071912,geocoded_unverified
+Abdullah,Coach,37,Quaidabad,24.866574,67.156004,estimated
+Abdullah,Coach,38,Qazafi Town,24.849501,67.225506,geocoded_unverified
+AL-Qadri,Coach,1,Khokhrapar,24.9040971,67.211932,geocoded_unverified
+AL-Qadri,Coach,2,Drigh Road,24.8863153,67.1261891,geocoded_unverified
+AL-Qadri,Coach,3,National Cement,24.9092952,67.1052711,geocoded_unverified
+AL-Qadri,Coach,4,National Stadium,24.8928039,67.082938,geocoded_unverified
+AL-Qadri,Coach,5,Liaquat Medical Hospital,24.8904754,67.0676323,geocoded_unverified
+AL-Qadri,Coach,6,Jail Road,24.8843596,67.0569033,geocoded_unverified
+AL-Qadri,Coach,7,Teen Hati,24.886358,67.038978,estimated
+AL-Qadri,Coach,8,Lasbela,24.8858107,67.032284,geocoded_unverified
+AL-Qadri,Coach,9,Lawrence Road,24.879247,67.0329694,geocoded_unverified
+AL-Qadri,Coach,10,Ranchor Lane,24.8619871,67.0174794,geocoded_unverified
+AL-Qadri,Coach,11,Lee Market,24.8597993,67.0158198,geocoded_unverified
+AL-Qadri,Coach,12,Kharadar,24.8500499,66.9943642,geocoded_unverified
+AL-Qadri,Coach,13,Jamat Khana,24.862706,66.98039,estimated
+AL-Qadri,Coach,14,Gulbai,24.8753619,66.9664159,geocoded_unverified
+AL-Qadri,Coach,15,Mauripur,24.8587345,66.9308173,geocoded_unverified
+AL-Qadri,Coach,16,Naval Colony,24.889558,67.037032,estimated
+AL-Qadri,Coach,17,Hawksbay,24.8761665,66.9040929,geocoded_unverified
+Rind,Coach,1,Lee Market,24.8597993,67.0158198,geocoded_unverified
+Rind,Coach,2,Hub Chowki,24.8919517,66.9790472,geocoded_unverified
+9-C,Other Bus,1,Malir Cantt,24.9519357,67.2262313,geocoded_unverified
+9-C,Other Bus,2,Wireless Gate,24.8853875,67.1681466,geocoded_unverified
+9-C,Other Bus,3,Star Gate,24.8872762,67.1559075,geocoded_unverified
+9-C,Other Bus,4,Colony Gate,24.886044,67.141048,estimated
+9-C,Other Bus,5,Natha Khan,24.8848113,67.1361423,geocoded_unverified
+9-C,Other Bus,6,Drigh Road,24.8863153,67.1261891,geocoded_unverified
+9-C,Other Bus,7,Karsaz,24.8869931,67.0890607,geocoded_unverified
+9-C,Other Bus,8,Awami Markaz,24.870879,67.0901495,geocoded_unverified
+9-C,Other Bus,9,Baloch Colony,24.879462,67.078849,estimated
+9-C,Other Bus,10,Fine House,24.9062104,67.0664966,geocoded_unverified
+9-C,Other Bus,11,Lal Kothi,24.9069549,67.0587394,geocoded_unverified
+9-C,Other Bus,12,Nursery,24.8719317,67.078799,geocoded_unverified
+9-C,Other Bus,13,FTC,24.8582766,67.0517932,geocoded_unverified
+9-C,Other Bus,14,Jinnah Hospital,24.8497339,67.0479787,geocoded_unverified
+9-C,Other Bus,15,Cantt Station,24.8431369,67.0378751,geocoded_unverified
+9-C,Other Bus,16,Race Course,24.877225,67.071455,estimated
+9-C,Other Bus,17,Bacha Party,24.837511,67.039009,estimated
+9-C,Other Bus,18,Punjab Chorangi,24.831885,67.040142,geocoded_unverified
+9-C,Other Bus,19,Khada Market,24.85928,66.9912149,geocoded_unverified
+9-C,Other Bus,20,DHA 26th Street,24.85809,67.003789,estimated
+9-C,Other Bus,21,Abdullah Shah Ghazi,24.856901,67.0163631,geocoded_unverified
+9-C,Other Bus,22,Bilawal Chorangi,24.8123188,67.0200174,geocoded_unverified
+9-C,Other Bus,23,Clifton,24.8156229,67.0068472,geocoded_unverified
+9-C,Other Bus,24,Ziauddin Hospital,24.9242308,67.045426,geocoded_unverified
+4-L,Other Bus,1,Maymar Complex,24.9264313,67.0784258,geocoded_unverified
+4-L,Other Bus,2,Paradise Bakery,24.9428553,67.097034,geocoded_unverified
+4-L,Other Bus,3,Al-Asif Square,24.9510215,67.0915684,geocoded_unverified
+4-L,Other Bus,4,Sohrab Goth,24.9505443,67.0897399,geocoded_unverified
+4-L,Other Bus,5,Water Pump,24.935298,67.074495,estimated
+4-L,Other Bus,6,Karimabad,24.9193056,67.0592494,geocoded_unverified
+4-L,Other Bus,7,Liaqatabad,24.8966241,67.0438291,geocoded_unverified
+4-L,Other Bus,8,Teen Hatti,24.8916589,67.0436876,geocoded_unverified
+4-L,Other Bus,9,Guru Mandar,24.8543031,67.0083172,geocoded_unverified
+4-L,Other Bus,10,Numaish,24.8730633,67.0364261,geocoded_unverified
+4-L,Other Bus,11,Saddar,24.8636044,67.0242606,geocoded_unverified
+4-L,Other Bus,12,Empress Market,24.8620983,67.0294872,geocoded_unverified
+4-L,Other Bus,13,Burns Road,24.8563183,67.0177523,geocoded_unverified
+4-L,Other Bus,14,MA Jinnah Road,24.8611698,67.0190285,geocoded_unverified
+4-L,Other Bus,15,Bolton Market,24.8507404,67.0001432,geocoded_unverified
+4-Q,Other Bus,1,Gulzaar-e-Hijri,24.9161201,67.0997543,geocoded_unverified
+4-Q,Other Bus,2,Abbas Town,24.933332,67.094747,estimated
+4-Q,Other Bus,3,Sohrab Goth,24.9505443,67.0897399,geocoded_unverified
+4-Q,Other Bus,4,Water Pump,24.935298,67.074495,estimated
+4-Q,Other Bus,5,Karimabad,24.9193056,67.0592494,geocoded_unverified
+4-Q,Other Bus,6,Liaqatabad,24.8966241,67.0438291,geocoded_unverified
+4-Q,Other Bus,7,Teen Hatti,24.8916589,67.0436876,geocoded_unverified
+4-Q,Other Bus,8,Guru Mandar,24.8543031,67.0083172,geocoded_unverified
+4-Q,Other Bus,9,Numaish,24.8730633,67.0364261,geocoded_unverified
+4-Q,Other Bus,10,MA Jinnah Road,24.8611698,67.0190285,geocoded_unverified
+4-Q,Other Bus,11,Jama Cloth,24.8584177,67.0140248,geocoded_unverified
+4-Q,Other Bus,12,Bolton Market,24.8507404,67.0001432,geocoded_unverified
+7-C,Other Bus,1,Bufferzone Gulzar-e-Madina Masjid,24.9464982,66.9594475,geocoded_unverified
+7-C,Other Bus,2,DC Office,24.950064,67.03628,estimated
+7-C,Other Bus,3,Peoples Chorangi,24.9482907,67.0656618,geocoded_unverified
+7-C,Other Bus,4,Saifi College,24.94547,67.062924,estimated
+7-C,Other Bus,5,Dental College,24.94265,67.060186,geocoded_unverified
+7-C,Other Bus,6,Ziauddin Hospital,24.9242308,67.045426,geocoded_unverified
+7-C,Other Bus,7,Musa Colony,24.921768,67.052338,estimated
+7-C,Other Bus,8,Karimabad,24.9193056,67.0592494,geocoded_unverified
+7-C,Other Bus,9,Liaqatabad 10,24.9087931,67.0514557,geocoded_unverified
+7-C,Other Bus,10,Dakhana,24.897604,67.038736,estimated
+7-C,Other Bus,11,Khamosh Colony,24.911789,67.04297,estimated
+7-C,Other Bus,12,Golimar,24.9147859,67.0344836,geocoded_unverified
+7-C,Other Bus,13,Bara Board,24.876294,67.025855,estimated
+7-C,Other Bus,14,Habib Bank,24.8843484,67.0288118,geocoded_unverified
+7-C,Other Bus,15,Ghani Chorangi,24.8927028,66.9885369,geocoded_unverified
+7-C,Other Bus,16,Sher Shah,24.888252,66.9835059,geocoded_unverified
+7-C,Other Bus,17,Meranaka,24.876139,66.991684,estimated
+7-C,Other Bus,18,Chakiwarah,24.864025,66.999863,geocoded_unverified
+7-C,Other Bus,19,Lee Market,24.8597993,67.0158198,geocoded_unverified
+7-C,Other Bus,20,Kharadar,24.8500499,66.9943642,geocoded_unverified
+7-C,Other Bus,21,Tower,24.861372,67.002673,estimated
+7-C,Other Bus,22,Fisheries,24.849276,67.027662,estimated
+7-C,Other Bus,23,Dockyard,24.8303869,66.9710483,geocoded_unverified
+11-C,Other Bus,1,Azam Basti,24.8401568,67.0766362,geocoded_unverified
+11-C,Other Bus,2,Parsi Colony,24.8716684,67.0305449,geocoded_unverified
+11-C,Other Bus,3,Kala Pul,24.8503816,67.0536257,geocoded_unverified
+11-C,Other Bus,4,Jinnah Hospital,24.8497339,67.0479787,geocoded_unverified
+11-C,Other Bus,5,Saddar,24.8636044,67.0242606,geocoded_unverified
+11-C,Other Bus,6,7th Day Hospital,24.8661719,67.0276214,geocoded_unverified
+11-C,Other Bus,7,Numaish,24.8730633,67.0364261,geocoded_unverified
+11-C,Other Bus,8,Guru Mandar,24.8543031,67.0083172,geocoded_unverified
+11-C,Other Bus,9,Islamia College,24.881928,67.048753,estimated
+11-C,Other Bus,10,Jail Chorangi,24.890792,67.061079,geocoded_unverified
+11-C,Other Bus,11,New Town Police Station,24.8888121,67.0604742,geocoded_unverified
+11-C,Other Bus,12,Sabzi Mandi,24.894283,67.067121,estimated
+11-C,Other Bus,13,Civic Centre,24.8997534,67.0737668,geocoded_unverified
+11-C,Other Bus,14,Urdu College,24.9130813,67.0912676,geocoded_unverified
+11-C,Other Bus,15,NIPA,24.9173431,67.0958294,geocoded_unverified
+11-C,Other Bus,16,Safari Park,24.9205008,67.1114464,geocoded_unverified
+11-C,Other Bus,17,Karachi University,24.924131,67.125456,estimated
+11-C,Other Bus,18,Samama,24.9096111,67.1148666,geocoded_unverified
+11-C,Other Bus,19,Mosamiyat,24.8952212,67.0816725,geocoded_unverified
+11-C,Other Bus,20,Johar Complex,24.9389889,67.1470314,geocoded_unverified
+11-C,Other Bus,21,Safoora Goth,24.9392946,67.1561264,geocoded_unverified
+11-C,Other Bus,22,Saadi Town,24.9697378,67.1705433,geocoded_unverified
+20,Other Bus,1,Baldia Town Sector 9-E,24.9166412,66.9589081,geocoded_unverified
+20,Other Bus,2,Sector 8,24.918376,66.964725,estimated
+20,Other Bus,3,Saeedabad,24.920111,66.9705409,geocoded_unverified
+20,Other Bus,4,Rubi Mor,24.9199449,66.963287,geocoded_unverified
+20,Other Bus,5,Police Training School,24.919261,66.975737,estimated
+20,Other Bus,6,Swat Colony 2,24.918577,66.9881863,geocoded_unverified
+20,Other Bus,7,No.3,24.913902,66.98273,estimated
+20,Other Bus,8,Rasheedabad,24.9092267,66.9772739,geocoded_unverified
+20,Other Bus,9,Labour Square,24.9043422,66.9835094,geocoded_unverified
+20,Other Bus,10,Police Station,24.90337,67.01343,estimated
+20,Other Bus,11,Valika,24.9023977,67.0433515,geocoded_unverified
+20,Other Bus,12,Habib Bank,24.8843484,67.0288118,geocoded_unverified
+20,Other Bus,13,Bara Board,24.876294,67.025855,estimated
+20,Other Bus,14,Bismillah Hotel,24.8664136,67.0228977,geocoded_unverified
+20,Other Bus,15,Raiksar,24.867327,67.021565,estimated
+20,Other Bus,16,Garden,24.8682398,67.0202317,geocoded_unverified
+20,Other Bus,17,Maki Masjid,24.867007,67.023799,estimated
+20,Other Bus,18,Taj Complex,24.8679434,67.0304704,geocoded_unverified
+20,Other Bus,19,Sadar,24.8641306,67.0168049,geocoded_unverified
+20,Other Bus,20,Lucky Star,24.859848,67.022651,estimated
+20,Other Bus,21,Zainab Market,24.8555648,67.0284963,geocoded_unverified
+20,Other Bus,22,Mehran Hotel,24.8518703,67.0337149,geocoded_unverified
+20,Other Bus,23,Cantt Station,24.8431369,67.0378751,geocoded_unverified
+20,Other Bus,24,Mohta Palace,24.8779844,67.0193072,geocoded_unverified
+20,Other Bus,25,Shereen Jinnah Colony,24.8827977,67.0520859,geocoded_unverified
+51 (Thatta),Other Bus,1,Thatta City,24.8552533,67.212909,geocoded_unverified
+51 (Thatta),Other Bus,2,Shidi Village,24.8843584,66.9965614,geocoded_unverified
+51 (Thatta),Other Bus,3,Pir Sarhindi Village,24.872338,67.002561,estimated
+51 (Thatta),Other Bus,4,Lashari Village,24.8603183,67.0085605,geocoded_unverified
+51 (Thatta),Other Bus,5,Model Village,24.7942064,67.1206288,geocoded_unverified
+51 (Thatta),Other Bus,6,Ghaghar Phatak,24.8757053,67.1813887,geocoded_unverified
+51 (Thatta),Other Bus,7,Steel Town,24.845368,67.264924,estimated
+51 (Thatta),Other Bus,8,Steel Mill Mor,24.882565,67.211403,estimated
+51 (Thatta),Other Bus,9,Port Qasim Mor,24.8662738,67.3001756,geocoded_unverified
+51 (Thatta),Other Bus,10,Abdullah Goth,24.8666315,67.2840661,geocoded_unverified
+51 (Thatta),Other Bus,11,Chokandi Qabristan,24.861772,67.274352,estimated
+51 (Thatta),Other Bus,12,Fast University,24.8569128,67.2646384,geocoded_unverified
+51 (Thatta),Other Bus,13,Bhains Colony Mor,24.8240238,67.2629334,geocoded_unverified
+51 (Thatta),Other Bus,14,Manzil Pump,24.858508,67.229387,estimated
+51 (Thatta),Other Bus,15,Quaidabad,24.866574,67.156004,estimated
+51 (Thatta),Other Bus,16,Murgi Khana,24.873567,67.119732,estimated
+51 (Thatta),Other Bus,17,Malir High Court,24.8738548,67.1958399,geocoded_unverified
+51 (Thatta),Other Bus,18,Malir 15,24.8813461,67.1902072,geocoded_unverified
+51 (Thatta),Other Bus,19,Malir Halt,24.8782815,67.1776464,geocoded_unverified
+51 (Thatta),Other Bus,20,Natha Khan,24.8848113,67.1361423,geocoded_unverified
+51 (Thatta),Other Bus,21,Drigh Road Stop,24.8761602,67.1010595,geocoded_unverified
+51 (Thatta),Other Bus,22,COD,24.888657,67.108437,estimated
+51 (Thatta),Other Bus,23,Millennium Mall,24.9011536,67.1158148,geocoded_unverified
+51 (Thatta),Other Bus,24,Dalmia/Stadium Road,24.8996716,67.1077804,geocoded_unverified
+51 (Thatta),Other Bus,25,Bahria University,24.893277,67.0881814,geocoded_unverified
+51 (Thatta),Other Bus,26,National Cricket Stadium,24.8928039,67.082938,geocoded_unverified
+51 (Thatta),Other Bus,27,Aga Khan Hospital,24.8833794,67.0351671,geocoded_unverified
+51 (Thatta),Other Bus,28,Liaquat National Hospital,24.8931161,67.0684484,geocoded_unverified
+51 (Thatta),Other Bus,29,New Town Chowk,24.88309,67.052437,estimated
+51 (Thatta),Other Bus,30,Numaish,24.8730633,67.0364261,geocoded_unverified
+51 (Thatta),Other Bus,31,Garden,24.8682398,67.0202317,geocoded_unverified
+51 (Thatta),Other Bus,32,Lee Market,24.8597993,67.0158198,geocoded_unverified
+55,Other Bus,1,Memon Goth,24.9203449,67.2516126,geocoded_unverified
+55,Other Bus,2,Bakra Piri,24.9258236,67.2704391,geocoded_unverified
+55,Other Bus,3,Malir 15,24.8813461,67.1902072,geocoded_unverified
+55,Other Bus,4,Malir Halt,24.8782815,67.1776464,geocoded_unverified
+55,Other Bus,5,Natha Khan,24.8848113,67.1361423,geocoded_unverified
+55,Other Bus,6,Drigh Road Stop,24.8761602,67.1010595,geocoded_unverified
+55,Other Bus,7,COD,24.888657,67.108437,estimated
+55,Other Bus,8,Millennium Mall,24.9011536,67.1158148,geocoded_unverified
+55,Other Bus,9,Dalmia/Stadium Road,24.8996716,67.1077804,geocoded_unverified
+55,Other Bus,10,Bahria University,24.893277,67.0881814,geocoded_unverified
+55,Other Bus,11,National Cricket Stadium,24.8928039,67.082938,geocoded_unverified
+55,Other Bus,12,Aga Khan Hospital,24.8833794,67.0351671,geocoded_unverified
+55,Other Bus,13,Liaquat National Hospital,24.8931161,67.0684484,geocoded_unverified
+55,Other Bus,14,New Town Chowk,24.88309,67.052437,estimated
+55,Other Bus,15,Numaish,24.8730633,67.0364261,geocoded_unverified
+55,Other Bus,16,Garden,24.8682398,67.0202317,geocoded_unverified
+55,Other Bus,17,Lee Market,24.8597993,67.0158198,geocoded_unverified
