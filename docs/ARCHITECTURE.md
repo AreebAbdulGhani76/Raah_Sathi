@@ -315,7 +315,7 @@ FastAPI serves the full contract at `/docs` and `/openapi.json`.
 - Search runs from the validated CSV in memory. If the database is down, it still works and says that rider reports could not be checked.
 - An accepted or rejected report is final. Contradicting it needs a new report.
 - Errors are short messages. Logs hold the type of an error, never a rider's text.
-- Bodies are limited to 16 KB. One client address may send 5 reports in 10 minutes, and all addresses together 100, because an address can be made up. The counts are in memory, per server process. The host in front of the website must set `X-Forwarded-For`.
+- Bodies are limited to 16 KB. One client address may send 5 reports in 10 minutes, and all addresses together 100, because an address can be made up. The counts are in memory, per server process. `create_app(client_address_header=...)` names a header to take the address from; `server.py` does this for Vercel, which always overwrites `X-Forwarded-For`.
 
 **Reviewer login.** The backend sends the login token to Supabase Auth, which says whose it is, and then looks for that user in `reviewers`. A Supabase account alone gives no access. To set it up:
 
@@ -354,6 +354,10 @@ The look follows the owner's reference design. It differs where the design would
 - Rejected input is never repeated in an error, because it could be a password.
 - Text is in plain English, as in the reference design. Searches can be in Roman Urdu or English.
 - Browser tests run at phone and desktop size against `tests/stand_in_api.py`: the real API and CSV, with made-up accounts. Reports are kept in memory, or in the Supabase test project when `E2E_DATABASE=1`. That run empties the test project first and leaves its reports there until the next database test. The main project is never used.
+
+### Deployment (Vercel)
+
+`vercel.json` defines two Vercel Services in one project: `api` (`server.py`) and `web`. `/api` goes straight to FastAPI, so `web/src/proxy.ts` is only used outside Vercel. Each copy of the API keeps one database connection and opens at most three, because Supabase's session pooler allows few in total.
 
 ### Running the database tests faster (T11)
 

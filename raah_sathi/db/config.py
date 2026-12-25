@@ -46,8 +46,13 @@ def database_url(name: str = "DATABASE_URL", env_file: Path = ENV_FILE) -> URL:
 
 
 def make_engine(url: URL, connect_timeout: int = 10) -> Engine:
+    # Supabase's session pooler allows few connections in total, and a host such as Vercel can
+    # run several copies of the API. So each copy keeps one and never opens more than three.
     return create_engine(
         url,
+        pool_size=1,
+        max_overflow=2,
+        pool_timeout=5,
         pool_pre_ping=True,
         hide_parameters=True,
         connect_args={"connect_timeout": connect_timeout},

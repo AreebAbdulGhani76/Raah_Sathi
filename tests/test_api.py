@@ -329,6 +329,19 @@ def test_reports_are_rate_limited(client):
     assert codes == [201] * 5 + [429]
 
 
+@pytest.mark.parametrize("header, blocked", [(None, True), ("x-forwarded-for", False)])
+def test_the_address_header_counts_only_where_the_host_sets_it(real, header, blocked):
+    services = build_services(real[0], store=StoreStub())
+    api = TestClient(create_app(services, client_address_header=header))
+    for number in range(5):
+        sent = api.post("/api/feedback", json=REPORT, headers={"X-Forwarded-For": "203.0.113.1"})
+        assert sent.status_code == 201, number
+    other = api.post("/api/feedback", json=REPORT, headers={"X-Forwarded-For": "203.0.113.2"})
+    assert (other.status_code == 429) == blocked
+    same = api.post("/api/feedback", json=REPORT, headers={"X-Forwarded-For": "203.0.113.1"})
+    assert same.status_code == 429
+
+
 def test_rate_limit_is_per_client_and_expires():
     now = [0.0]
     limiter = RateLimiter(2, 60, total=100, clock=lambda: now[0])

@@ -64,7 +64,7 @@ Checked on 2026-12-25 against Section 13 of [PRD.md](PRD.md). Test files are in 
 | Criterion | Result | Evidence |
 |---|---|---|
 | Automated tests cover the listed areas | Pass | All the files above |
-| Backend tests and frontend checks pass | Pass | 394 backend tests (23 of them on the Supabase test project, last run before the redesign), 23 component tests and 24 browser tests; also Ruff, ESLint, Prettier, TypeScript and the production build |
+| Backend tests and frontend checks pass | Pass | 396 backend tests (23 of them on the Supabase test project), 23 component tests and 24 browser tests; also Ruff, ESLint, Prettier, TypeScript and the production build |
 | Setup and import are documented | Pass | [README.md](../README.md) |
 
 ## Whole flow

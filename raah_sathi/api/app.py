@@ -290,6 +290,10 @@ def decide_feedback(
 
 
 def _client(request: Request) -> str:
+    """The address that report and login limits are counted by."""
+    header = request.app.state.client_address_header
+    if header and (address := request.headers.get(header)):
+        return address
     return request.client.host if request.client else "unknown"
 
 
@@ -317,8 +321,12 @@ def _error(status: int, detail: str) -> JSONResponse:
     return JSONResponse({"detail": detail}, status)
 
 
-def create_app(services: Services | None = None) -> FastAPI:
+def create_app(
+    services: Services | None = None, client_address_header: str | None = None
+) -> FastAPI:
+    """Name a client address header only if the host always sets it, or anyone can fake it."""
     app = FastAPI(title="Raah_Sathi API")
+    app.state.client_address_header = client_address_header
     app.state.services = services or services_from_settings()
     app.add_middleware(BodyLimit)
     app.include_router(public)

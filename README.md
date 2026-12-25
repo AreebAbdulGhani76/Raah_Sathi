@@ -93,11 +93,25 @@ npm run test:e2e
 
 Set `$env:E2E_DATABASE = "1"` before the last command to run the browser tests on the Supabase test project instead of in memory.
 
+## Deploy on Vercel
+
+`vercel.json` puts the website and the API in one Vercel project: addresses under `/api` go to FastAPI, all others to Next.js. This uses Vercel Services, which is in beta. The database stays on Supabase.
+
+1. In Vercel, choose **Add New > Project** and import this repository. Leave **Root Directory** as it is.
+2. Under **Environment Variables**, add `DATABASE_URL`, `SUPABASE_URL` and `SUPABASE_PUBLISHABLE_KEY` for **Production** only. Preview deployments then cannot write to the main database. Do not add `TEST_DATABASE_URL` or `API_URL`.
+3. Deploy, then open `/api/health` on the new address. It should answer `{"status":"ok","database":"ok"}`.
+
+Good to know:
+
+- Migrations and the CSV import are not part of a deployment. Run them from your computer, as in "Set up", before you deploy code that needs them.
+- The API runs in Seoul (`icn1`), next to the Supabase project. If the database moves, change `regions` in `vercel.json`.
+- Vercel can run several copies of the API. Each opens at most three database connections, and each counts the report and login limits for itself, so the real limits can be higher than the numbers in the code.
+
 ## Before going public
 
 - Settle where the CSV came from and whether it may be published. This is not known.
 - Put both parts behind HTTPS. The reviewer login cookie needs it.
-- Only the website should be reachable from outside. The host in front of it must set `X-Forwarded-For`, because the report and login limits count per address.
+- Only the website should be reachable from outside. The report and login limits count per address, so the API has to learn the visitor's real one. On Vercel this is set up in `server.py`.
 - Plan backups. The Supabase Free plan has none, and it pauses a project after a week without use.
 
 ## Known limits
