@@ -6,3 +6,7 @@ __pycache__/
 !.env.example
 node_modules/
 .next/
+next-env.d.ts
+*.tsbuildinfo
+web/test-results/
+web/playwright-report/
